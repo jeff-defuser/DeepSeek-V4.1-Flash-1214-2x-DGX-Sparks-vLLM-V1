@@ -13,7 +13,7 @@
 
 **Branch 1 (`vLLM V1`, originally certified as `Surgical V3 Golden`): Clean-room Apache-2.0 custom `vLLM 0.35+` engine with zero-spill `sm_121a` hybrid MoE kernels (`NVFP4 + 3-bit + 2-bit`), `io_uring + O_DIRECT` NVMe Engram streamer, and Z3 formal proofs for hosting [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (`763.2B`) on `2× NVIDIA DGX Spark`.**
 
-> **Recommended Production Successor:** For daily serving on `2× NVIDIA DGX Spark`, use Branch 2 — **[`jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5)** (`1.52×` decode, `2.03×` prefill, `512K` context, `0.015441` Native-1214 KLD `#1`, native Vision OCR, and `70.71 tok/s` `c=4` soak). This `vLLM V1` repository is preserved as our certified reference baseline and engineering case study.
+> **Recommended Production Successor:** For daily serving on `2× NVIDIA DGX Spark`, use Branch 2 — **[`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5)** (`1.52×` decode, `2.03×` prefill, `512K` context, `0.015441` Native-1214 KLD `#1`, native Vision OCR, and `70.71 tok/s` `c=4` soak). This `vLLM V1` repository is preserved as our certified reference baseline and engineering case study.
 
 - **Self-Learning Engineering Course (Why `vLLM` Hit 6 Walls & How We Built `TensorFold V1.5`):**
   - [English Course (`docs/SELF_LEARNING_COURSE.md`)](docs/SELF_LEARNING_COURSE.md)

@@ -3,8 +3,8 @@
 **Language:** **English** | [简体中文](SELF_LEARNING_COURSE.zh-CN.md) | [繁體中文](SELF_LEARNING_COURSE.zh-TW.md)
 
 **Companion Repositories:**
-- **Branch 1 (`vLLM V1`):** [`jeff-defuser/DeepSeek-V4.1-DGX-Spark-vLLM-V1`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-vLLM-V1)
-- **Branch 2 (`TensorFold V1.5` — Production Daily Driver):** [`jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5)
+- **Branch 1 (`vLLM V1`):** [`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-vLLM-V1`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-vLLM-V1)
+- **Branch 2 (`TensorFold V1.5` — Production Daily Driver):** [`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5)
 
 > This document is a first-principles engineering course distilled from building, benchmarking, and certifying two complete inference engines for `deepseek-ai/DeepSeek-V4.1-Flash-1214` (`763.2B` logical parameters, `475.25 GiB` native weights) on twin `NVIDIA DGX Spark` (`GB10 sm_121a`) nodes. Every architectural choice, dead end, and performance number below is verified on real silicon.
 

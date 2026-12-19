@@ -13,7 +13,7 @@
 
 **分支一（`vLLM V1`，原認證名 `Surgical V3 Golden`）：專為兩台 `NVIDIA DGX Spark`（`GB10 sm_121a` + 雙軌 `200GbE` ConnectX-7）打造的 Apache-2.0 潔淨客製 `vLLM 0.35+` 推理引擎，配備零溢出 `sm_121a` 混合精度 MoE 核心（`NVFP4 + 3-bit + 2-bit`）、`io_uring + O_DIRECT` NVMe Engram 串流載入器與 Z3 形式化證明，用於本機部署 [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（`763.2B`）。**
 
-> **推薦主力版本：** 日常部署請使用分支二 —— **[`jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5)**（解碼 `1.52×`、Prefill `2.03×`、`512K` 上下文、原生 `1214` KLD `0.015441` 居 2×Spark 第一、支援視覺 OCR、`c=4` 壓測 `70.71 tok/s`）。本 `vLLM V1` 儲存庫保留作為已認證基線與工程對照案例。
+> **推薦主力版本：** 日常部署請使用分支二 —— **[`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5)**（解碼 `1.52×`、Prefill `2.03×`、`512K` 上下文、原生 `1214` KLD `0.015441` 居 2×Spark 第一、支援視覺 OCR、`c=4` 壓測 `70.71 tok/s`）。本 `vLLM V1` 儲存庫保留作為已認證基線與工程對照案例。
 
 - **完整自學工程課程（為什麼 `vLLM` 撞上 6 堵牆，以及如何打造 `TensorFold V1.5`）：**
   - [English (`docs/SELF_LEARNING_COURSE.md`)](docs/SELF_LEARNING_COURSE.md)

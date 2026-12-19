@@ -3,8 +3,8 @@
 **语言版本：** [English](SELF_LEARNING_COURSE.md) | **简体中文** | [繁體中文](SELF_LEARNING_COURSE.zh-TW.md)
 
 **双分支仓库：**
-- **分支一（`vLLM V1`）：** [`jeff-defuser/DeepSeek-V4.1-DGX-Spark-vLLM-V1`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-vLLM-V1)
-- **分支二（`TensorFold V1.5` — 当前主力）：** [`jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-DGX-Spark-TensorFold-V1.5)
+- **分支一（`vLLM V1`）：** [`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-vLLM-V1`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-vLLM-V1)
+- **分支二（`TensorFold V1.5` — 当前主力）：** [`jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5`](https://github.com/jeff-defuser/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks-TensorFold-V1.5)
 
 > 本教程基于在两台 `NVIDIA DGX Spark`（`GB10 sm_121a`）上从零构建、实测并认证两套推理引擎（`vLLM V1` 与 `TensorFold V1.5`）的完整工程记录整理而成。所有架构推导、被淘汰的死路以及性能指标均来自真实硬件测量。
 
