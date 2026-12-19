@@ -1,0 +1,20 @@
+{
+  "2K": {
+    "prompt_tokens": 2041,
+    "ttft_s": 3.9113,
+    "prefill_tok_s": 521.82,
+    "reply": "OK"
+  },
+  "8K": {
+    "prompt_tokens": 8177,
+    "ttft_s": 15.2885,
+    "prefill_tok_s": 534.85,
+    "reply": "OK"
+  },
+  "32K": {
+    "prompt_tokens": 32773,
+    "ttft_s": 62.9317,
+    "prefill_tok_s": 520.77,
+    "reply": "OK"
+  }
+}

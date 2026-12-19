@@ -1,0 +1,28 @@
+{
+  "rank_dir": "/home/jeff/models/dsv41-stage-a-rank1",
+  "expected_rank": 1,
+  "threads": 8,
+  "hold_resident": false,
+  "num_shards": 47,
+  "num_tensors": 1934,
+  "total_file_gib": 104.6696,
+  "payload_loaded_gib": 104.6692,
+  "header_parse_s": 0.009,
+  "odirect_io_s": 23.567,
+  "total_cold_load_s": 23.577,
+  "effective_GBps": 4.767,
+  "effective_GiBps": 4.44,
+  "checksum_samples_verified": 4,
+  "checksum_mismatches": 0,
+  "meminfo": {
+    "before_Cached_MiB": 75750.12,
+    "after_Cached_MiB": 75750.88,
+    "cached_delta_MiB": 0.76,
+    "buffers_delta_MiB": 0.02,
+    "before_MemAvailable_GiB": 116.685,
+    "after_MemAvailable_GiB": 110.8,
+    "swap_before_MiB": 8.57,
+    "swap_after_MiB": 8.57,
+    "swap_delta_MiB": 0.0
+  }
+}

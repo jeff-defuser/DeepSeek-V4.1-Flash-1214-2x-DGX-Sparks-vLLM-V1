@@ -1,0 +1,16 @@
+{
+  "asus": {
+    "MemTotal_GiB": 121.625,
+    "MemAvailable_GiB": 117.094,
+    "Cached_MiB": 88129.07,
+    "SwapUsed_MiB": 0.04,
+    "gpu": "NVIDIA GB10, 305 MHz, 40, 5.08 W"
+  },
+  "msi": {
+    "MemTotal_GiB": 121.624,
+    "MemAvailable_GiB": 117.186,
+    "Cached_MiB": 90118.52,
+    "SwapUsed_MiB": 8.36,
+    "gpu": "NVIDIA GB10, 305 MHz, 40, 5.53 W"
+  }
+}

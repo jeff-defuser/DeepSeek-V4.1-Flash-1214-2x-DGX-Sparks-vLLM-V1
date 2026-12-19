@@ -1,0 +1,176 @@
+{
+  "msi": {
+    "randread_4k_qd1_j1": {
+      "iops": 3283.7,
+      "bw_MBps": 13.45,
+      "bw_MiBps": 12.83,
+      "bw_GBps": 0.013,
+      "clat_mean_us": 300.03,
+      "clat_p50_us": 94.72,
+      "clat_p99_us": 1974.27,
+      "clat_p999_us": 2342.91
+    },
+    "randread_4k_qd32_j1": {
+      "iops": 280426.6,
+      "bw_MBps": 1148.63,
+      "bw_MiBps": 1095.42,
+      "bw_GBps": 1.149,
+      "clat_mean_us": 112.13,
+      "clat_p50_us": 100.86,
+      "clat_p99_us": 257.02,
+      "clat_p999_us": 419.84
+    },
+    "randread_4k_qd128_j1": {
+      "iops": 380082.2,
+      "bw_MBps": 1556.82,
+      "bw_MiBps": 1484.7,
+      "bw_GBps": 1.557,
+      "clat_mean_us": 334.24,
+      "clat_p50_us": 333.82,
+      "clat_p99_us": 473.09,
+      "clat_p999_us": 536.58
+    },
+    "randread_4k_qd512_j1": {
+      "iops": 384304.5,
+      "bw_MBps": 1574.11,
+      "bw_MiBps": 1501.19,
+      "bw_GBps": 1.574,
+      "clat_mean_us": 1329.63,
+      "clat_p50_us": 1335.3,
+      "clat_p99_us": 1482.75,
+      "clat_p999_us": 1548.29
+    },
+    "read_1m_qd1_j1": {
+      "iops": 2724.8,
+      "bw_MBps": 2857.14,
+      "bw_MiBps": 2724.78,
+      "bw_GBps": 2.857,
+      "clat_mean_us": 326.68,
+      "clat_p50_us": 313.34,
+      "clat_p99_us": 610.3,
+      "clat_p999_us": 1990.66
+    },
+    "read_1m_qd32_j1": {
+      "iops": 6529.3,
+      "bw_MBps": 6846.46,
+      "bw_MiBps": 6529.29,
+      "bw_GBps": 6.846,
+      "clat_mean_us": 4859.47,
+      "clat_p50_us": 4816.9,
+      "clat_p99_us": 6193.15,
+      "clat_p999_us": 7438.34
+    },
+    "read_1m_qd128_j1": {
+      "iops": 6422.9,
+      "bw_MBps": 6734.87,
+      "bw_MiBps": 6422.87,
+      "bw_GBps": 6.735,
+      "clat_mean_us": 19850.45,
+      "clat_p50_us": 19529.73,
+      "clat_p99_us": 36962.3,
+      "clat_p999_us": 52166.66
+    },
+    "read_1m_qd512_j1": {
+      "iops": 6485.5,
+      "bw_MBps": 6800.51,
+      "bw_MiBps": 6485.48,
+      "bw_GBps": 6.801,
+      "clat_mean_us": 78195.21,
+      "clat_p50_us": 78118.91,
+      "clat_p99_us": 98041.86,
+      "clat_p999_us": 120061.95
+    },
+    "randread_4k_qd128_j4": {
+      "iops": 799795.8,
+      "bw_MBps": 3275.96,
+      "bw_MiBps": 3124.2,
+      "bw_GBps": 3.276,
+      "clat_mean_us": 637.53,
+      "clat_p50_us": 415.74,
+      "clat_p99_us": 4882.43,
+      "clat_p999_us": 6193.15
+    }
+  },
+  "asus": {
+    "randread_4k_qd1_j1": {
+      "iops": 17180.2,
+      "bw_MBps": 70.37,
+      "bw_MiBps": 67.11,
+      "bw_GBps": 0.07,
+      "clat_mean_us": 56.8,
+      "clat_p50_us": 52.99,
+      "clat_p99_us": 82.43,
+      "clat_p999_us": 156.67
+    },
+    "randread_4k_qd32_j1": {
+      "iops": 227780.6,
+      "bw_MBps": 932.99,
+      "bw_MiBps": 889.77,
+      "bw_GBps": 0.933,
+      "clat_mean_us": 138.6,
+      "clat_p50_us": 140.29,
+      "clat_p99_us": 238.59,
+      "clat_p999_us": 309.25
+    },
+    "randread_4k_qd128_j1": {
+      "iops": 396652.6,
+      "bw_MBps": 1624.69,
+      "bw_MiBps": 1549.42,
+      "bw_GBps": 1.625,
+      "clat_mean_us": 320.26,
+      "clat_p50_us": 313.34,
+      "clat_p99_us": 456.7,
+      "clat_p999_us": 544.77
+    },
+    "randread_4k_qd512_j1": {
+      "iops": 400999.8,
+      "bw_MBps": 1642.49,
+      "bw_MiBps": 1566.41,
+      "bw_GBps": 1.642,
+      "clat_mean_us": 1274.1,
+      "clat_p50_us": 1269.76,
+      "clat_p99_us": 1417.22,
+      "clat_p999_us": 1515.52
+    },
+    "read_1m_qd1_j1": {
+      "iops": 2927.5,
+      "bw_MBps": 3069.73,
+      "bw_MiBps": 2927.52,
+      "bw_GBps": 3.07,
+      "clat_mean_us": 305.02,
+      "clat_p50_us": 305.15,
+      "clat_p99_us": 321.54,
+      "clat_p999_us": 444.42
+    },
+    "read_1m_qd32_j1": {
+      "iops": 6622.2,
+      "bw_MBps": 6943.9,
+      "bw_MiBps": 6622.22,
+      "bw_GBps": 6.944,
+      "clat_mean_us": 4792.71,
+      "clat_p50_us": 4816.9,
+      "clat_p99_us": 6586.37,
+      "clat_p999_us": 8978.43
+    },
+    "read_1m_qd128_j1": {
+      "iops": 6594.3,
+      "bw_MBps": 6914.6,
+      "bw_MiBps": 6594.28,
+      "bw_GBps": 6.915,
+      "clat_mean_us": 19240.55,
+      "clat_p50_us": 19267.58,
+      "clat_p99_us": 35913.73,
+      "clat_p999_us": 39059.46
+    },
+    "read_1m_qd512_j1": {
+      "iops": 6568.9,
+      "bw_MBps": 6888.0,
+      "bw_MiBps": 6568.91,
+      "bw_GBps": 6.888,
+      "clat_mean_us": 74198.91,
+      "clat_p50_us": 77070.34,
+      "clat_p99_us": 95944.7,
+      "clat_p999_us": 102236.16
+    }
+  }
+}

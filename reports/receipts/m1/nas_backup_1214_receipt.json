@@ -1,0 +1,10 @@
+{
+  "source": "/home/jeff/models/dsv41-raw/deepseek_1214",
+  "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/raw/deepseek_1214",
+  "files_verified": 16,
+  "mismatches": 0,
+  "bytes": 213815857013,
+  "gib": 199.1315,
+  "elapsed_s": 853,
+  "avg_MBps": 250.66
+}

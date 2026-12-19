@@ -1,0 +1,8 @@
+{
+  "source": "/home/jeff/models/dsv41-stage-a-rank0",
+  "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/stage-a-rank0",
+  "bytes": 213773000914,
+  "gib": 199.0916,
+  "elapsed_s": 915,
+  "avg_MBps": 233.63
+}

@@ -1,0 +1,37 @@
+ WARNING: BW peak won't be measured in this run.
+---------------------------------------------------------------------------------------
+                    RDMA_Write BW Test
+ Dual-port       : OFF		Device         : roceP2p1s0f1
+ Number of qps   : 4		Transport type : IB
+ Connection type : RC		Using SRQ      : OFF
+ PCIe relax order: ON
+ ibv_wr* API     : ON
+ TX depth        : 128
+ CQ Moderation   : 1
+ Mtu             : 4096[B]
+ Link type       : Ethernet
+ GID index       : 3
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0000 QPN 0x02b0 PSN 0x3de39e RKey 0x1e04ee VAddr 0x00f06d510cd000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:11
+ local address: LID 0000 QPN 0x02b1 PSN 0x494830 RKey 0x1e04ee VAddr 0x00f06d510d5000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:11
+ local address: LID 0000 QPN 0x02b2 PSN 0xc05dba RKey 0x1e04ee VAddr 0x00f06d510dd000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:11
+ local address: LID 0000 QPN 0x02b3 PSN 0xbba381 RKey 0x1e04ee VAddr 0x00f06d510e5000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:11
+ remote address: LID 0000 QPN 0x02b0 PSN 0x2251c0 RKey 0x1e04ee VAddr 0x00e86c57d2d000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:10
+ remote address: LID 0000 QPN 0x02b1 PSN 0xd6b8aa RKey 0x1e04ee VAddr 0x00e86c57d35000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:10
+ remote address: LID 0000 QPN 0x02b2 PSN 0x7eddac RKey 0x1e04ee VAddr 0x00e86c57d3d000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:10
+ remote address: LID 0000 QPN 0x02b3 PSN 0xe3898b RKey 0x1e04ee VAddr 0x00e86c57d45000
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:01:02:10
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 32768      1274502          0.00               111.37 		   0.424830
+---------------------------------------------------------------------------------------

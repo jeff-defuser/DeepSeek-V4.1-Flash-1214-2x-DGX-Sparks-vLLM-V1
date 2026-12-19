@@ -1,0 +1,102 @@
+{
+  "label": "m6_1_thresh0",
+  "mem_pre": {
+    "asus": {
+      "mem_total_mib": 124544,
+      "mem_used_mib": 121123,
+      "mem_avail_mib": 3420,
+      "mem_avail_gib": 3.34,
+      "swap_used_mib": 74
+    },
+    "msi": {
+      "mem_total_mib": 124542,
+      "mem_used_mib": 120124,
+      "mem_avail_mib": 4418,
+      "mem_avail_gib": 4.314,
+      "swap_used_mib": 66
+    }
+  },
+  "mem_post": {
+    "asus": {
+      "mem_total_mib": 124544,
+      "mem_used_mib": 121258,
+      "mem_avail_mib": 3285,
+      "mem_avail_gib": 3.208,
+      "swap_used_mib": 74
+    },
+    "msi": {
+      "mem_total_mib": 124542,
+      "mem_used_mib": 120247,
+      "mem_avail_mib": 4295,
+      "mem_avail_gib": 4.194,
+      "swap_used_mib": 66
+    }
+  },
+  "greedy_3of3": {
+    "hashes": [
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18"
+    ],
+    "exact_match_3of3": true,
+    "sha256": "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18"
+  },
+  "decode": {
+    "c1": {
+      "concurrency": 1,
+      "total_completion_tokens": 192,
+      "wall_s": 9.282,
+      "aggregate_tok_s": 20.69,
+      "per_stream_mean_decode_tok_s": 22.02,
+      "mean_ttft_s": 0.607,
+      "dspark_num_drafts": 65,
+      "dspark_num_draft_tokens": 325,
+      "dspark_num_accepted_tokens": 128,
+      "dspark_effective_k": 5.0,
+      "dspark_acceptance_rate_alpha": 0.3938,
+      "dspark_mean_tokens_per_step": 2.969
+    },
+    "c2": {
+      "concurrency": 2,
+      "total_completion_tokens": 384,
+      "wall_s": 11.081,
+      "aggregate_tok_s": 34.65,
+      "per_stream_mean_decode_tok_s": 20.14,
+      "mean_ttft_s": 0.7275,
+      "dspark_num_drafts": 110,
+      "dspark_num_draft_tokens": 550,
+      "dspark_num_accepted_tokens": 278,
+      "dspark_effective_k": 5.0,
+      "dspark_acceptance_rate_alpha": 0.5055,
+      "dspark_mean_tokens_per_step": 3.527
+    },
+    "c4": {
+      "concurrency": 4,
+      "total_completion_tokens": 768,
+      "wall_s": 16.116,
+      "aggregate_tok_s": 47.65,
+      "per_stream_mean_decode_tok_s": 13.8,
+      "mean_ttft_s": 0.9016,
+      "dspark_num_drafts": 274,
+      "dspark_num_draft_tokens": 838,
+      "dspark_num_accepted_tokens": 496,
+      "dspark_effective_k": 3.06,
+      "dspark_acceptance_rate_alpha": 0.5919,
+      "dspark_mean_tokens_per_step": 2.81
+    },
+    "c5": {
+      "concurrency": 5,
+      "total_completion_tokens": 480,
+      "wall_s": 13.842,
+      "aggregate_tok_s": 34.68,
+      "per_stream_mean_decode_tok_s": 7.7,
+      "mean_ttft_s": 0.9897,
+      "dspark_num_drafts": 15,
+      "dspark_num_draft_tokens": 51,
+      "dspark_num_accepted_tokens": 13,
+      "dspark_effective_k": 3.4,
+      "dspark_acceptance_rate_alpha": 0.2549,
+      "dspark_mean_tokens_per_step": 1.867
+    }
+  }
+}

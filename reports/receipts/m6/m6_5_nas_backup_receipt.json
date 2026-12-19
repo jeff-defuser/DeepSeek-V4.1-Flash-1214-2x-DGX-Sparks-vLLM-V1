@@ -1,0 +1,73 @@
+{
+  "host": "msi -> nas-lan (192.168.1.196:/volume1/Llamas/DeepSeek-V4.1-Flash-1214/packs/)",
+  "wifi_bytes_transferred": 0,
+  "engram_skipped_already_backed_up_in_m1": true,
+  "total_backed_up_gib": 193.9041,
+  "total_elapsed_s": 920,
+  "avg_MBps": 226.31,
+  "streams": [
+    {
+      "label": "stage_b_rank0",
+      "source": "/home/jeff/models/dsv41-stage-b-rank0",
+      "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-stage-b-rank0",
+      "src_bytes": 104101324450,
+      "dst_bytes": 104101324450,
+      "exact_byte_match": true,
+      "dst_gib": 96.9519,
+      "files": 55,
+      "elapsed_s": 457,
+      "avg_MBps": 227.79
+    },
+    {
+      "label": "stage_b_rank1",
+      "source": "/home/jeff/models/dsv41-stage-b-rank1",
+      "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-stage-b-rank1",
+      "src_bytes": 104101324450,
+      "dst_bytes": 104101324450,
+      "exact_byte_match": true,
+      "dst_gib": 96.9519,
+      "files": 55,
+      "elapsed_s": 462,
+      "avg_MBps": 225.33
+    },
+    {
+      "label": "stage_b_eval",
+      "source": "/home/jeff/models/dsv41-eval",
+      "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-eval",
+      "src_bytes": 270897,
+      "dst_bytes": 270897,
+      "exact_byte_match": true,
+      "dst_gib": 0.0003,
+      "files": 2,
+      "elapsed_s": 1,
+      "avg_MBps": 0.27
+    }
+  ],
+  "sha256_spot_checks": [
+    {
+      "src": "/home/jeff/models/dsv41-eval/stage_b_waterfill_plan.json",
+      "dst": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-eval/stage_b_waterfill_plan.json",
+      "sha256": "be7ad45c8a04a8e6edf9c0c36eaf95aa45e7e84aa785a6948730256ee5bc3539",
+      "match": true
+    },
+    {
+      "src": "/home/jeff/models/dsv41-eval/r1_stage_b_dspark.json.gz",
+      "dst": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-eval/r1_stage_b_dspark.json.gz",
+      "sha256": "879add553710106f9c238245d79b90a234f73d68c63e436a22814c17e52f2360",
+      "match": true
+    },
+    {
+      "src": "/home/jeff/models/dsv41-stage-b-rank0/config.json",
+      "dst": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-stage-b-rank0/config.json",
+      "sha256": "438252a3b1494872318166cfb522ad53500516edb8b295072a7b90867585ed12",
+      "match": true
+    },
+    {
+      "src": "/home/jeff/models/dsv41-stage-b-rank1/config.json",
+      "dst": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/packs/dsv41-stage-b-rank1/config.json",
+      "sha256": "86431da4e6777ce36489422dae9829821adcfc96724ced907ccb6cb77dff7b53",
+      "match": true
+    }
+  ],
+  "all_exact_match": true
+}

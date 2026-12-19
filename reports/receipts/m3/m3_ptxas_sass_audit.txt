@@ -1,0 +1,70 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN8surgical35moe_hybrid_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical35moe_hybrid_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 11.734 ms
+ptxas info    : Compiling entry function '_ZN8surgical33hybrid_post_down_had_sm121_kernelEiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical33hybrid_post_down_had_sm121_kernelEiNS_13HybridWeightsENS_15HybridWorkspaceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 5.606 ms
+ptxas info    : Compiling entry function '_ZN8surgical28moe_hybrid_down_sm121_kernelEiiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical28moe_hybrid_down_sm121_kernelEiiNS_13HybridWeightsENS_15HybridWorkspaceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 0 barriers, 1152 bytes smem
+ptxas info    : Compile time = 67.811 ms
+ptxas info    : Compiling entry function '_ZN8surgical31hybrid_post_swiglu_sm121_kernelEifNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical31hybrid_post_swiglu_sm121_kernelEifNS_13HybridWeightsENS_15HybridWorkspaceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 17.605 ms
+ptxas info    : Compiling entry function '_ZN8surgical31moe_hybrid_gate_up_sm121_kernelEPK13__nv_bfloat16iiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical31moe_hybrid_gate_up_sm121_kernelEPK13__nv_bfloat16iiNS_13HybridWeightsENS_15HybridWorkspaceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 0 barriers, 1152 bytes smem
+ptxas info    : Compile time = 61.616 ms
+ptxas info    : Compiling entry function '_ZN8surgical30hybrid_prep_x_rot_sm121_kernelEPK13__nv_bfloat16iNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical30hybrid_prep_x_rot_sm121_kernelEPK13__nv_bfloat16iNS_13HybridWeightsENS_15HybridWorkspaceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 6.389 ms
+ptxas info    : Compiling entry function '_ZN8surgical25group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical25group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 4224 bytes smem
+ptxas info    : Compile time = 21.493 ms
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN8surgical32prefill_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical32prefill_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 11.642 ms
+ptxas info    : Compiling entry function '_ZN8surgical34prefill_post_down_had_sm121_kernelEP6__halfPKiPKhS3_PKS0_S7_ii' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical34prefill_post_down_had_sm121_kernelEP6__halfPKiPKhS3_PKS0_S7_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers
+ptxas info    : Compile time = 3.816 ms
+ptxas info    : Compiling entry function '_ZN8surgical43prefill_post_gate_up_swiglu_i8_sm121_kernelEPK6__halfS2_PKiPKhS4_S2_S2_S2_S2_S2_S2_PaPfiif' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical43prefill_post_gate_up_swiglu_i8_sm121_kernelEPK6__halfS2_PKiPKhS4_S2_S2_S2_S2_S2_S2_PaPfiif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 16.458 ms
+ptxas info    : Compiling entry function '_ZN8surgical32moe_prefill_gemm_i8_sm121_kernelEPKaPKfP6__halfiiiiPKiPKhS7_S7_S7_S9_S9_S3_iiPKtSB_' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical32moe_prefill_gemm_i8_sm121_kernelEPKaPKfP6__halfiiiiPKiPKhS7_S7_S7_S9_S9_S3_iiPKtSB_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 14208 bytes smem
+ptxas info    : Compile time = 43.945 ms
+ptxas info    : Compiling entry function '_ZN8surgical32prefill_prep_act_i8_sm121_kernelEPK13__nv_bfloat16PKiS4_PKhS4_PK6__halfS9_PaPfii' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical32prefill_prep_act_i8_sm121_kernelEPK13__nv_bfloat16PKiS4_PKhS4_PK6__halfS9_PaPfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 8.549 ms
+ptxas info    : Compiling entry function '_ZN8surgical33prefill_group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_S4_S4_' for 'sm_121a'
+ptxas info    : Function properties for _ZN8surgical33prefill_group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_S4_S4_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 4096 bytes smem
+ptxas info    : Compile time = 7.572 ms
+
+=== 2. cuobjdump -sass local/stack spill check ===
+STL_count=0 LDL_count=0

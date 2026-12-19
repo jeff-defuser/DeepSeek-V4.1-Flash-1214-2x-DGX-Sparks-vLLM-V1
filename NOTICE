@@ -1,0 +1,35 @@
+Surgical V3-DSV41 (`dsv41-surgical-v3`)
+Copyright 2026 Jeff (@jeff-defuser) and Contributors.
+Licensed under the Apache License, Version 2.0 (see ../LICENSE).
+
+Clean-Room License Firewall Policy:
+This project strictly prohibits copying, cloning, linking, or deriving from any
+AGPL-3.0-licensed component (including vcruz305/vllm-exl3 and patches thereto).
+
+Third-Party Attributions & Reference Specifications (Permissive Only):
+1. DeepSeek-V4.1-Flash-1214 (Model weights, reference inference/, encoding/)
+   Copyright (c) 2026 DeepSeek-AI — MIT License
+   https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+
+2. vLLM (Base serving engine & DeepseekV41ForCausalLM architecture)
+   Copyright (c) vLLM Team — Apache License 2.0
+   https://github.com/vllm-project/vllm
+
+3. FlashInfer (Blackwell MLA / sparse attention primitives)
+   Copyright (c) FlashInfer Contributors & NVIDIA Corporation — Apache-2.0 / BSD-3-Clause
+   https://github.com/flashinfer-ai/flashinfer
+
+4. ExLlamaV3 (EXL3 MUL1 trellis & Walsh-Hadamard format specification / device math)
+   Copyright (c) 2025-2026 Turboderp — MIT License
+   https://github.com/turboderp-org/exllamav3
+
+5. diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000 (Calibrated 3-bit MUL1
+   routed expert weights in shards 03..42; MIT-licensed xmoe / vLLM diffs only)
+   Copyright (c) 2026 Diffbot — MIT License
+   (Note: recipe/patches/vllm-exl3/ is AGPL-3.0-only and is strictly excluded.)
+   https://huggingface.co/diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000
+
+6. LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4 (Lossless MXFP4 -> NVFP4 expert transcode
+   specification & verification rules)
+   Copyright (c) 2026 LibertAIDAI — MIT License
+   https://huggingface.co/LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4

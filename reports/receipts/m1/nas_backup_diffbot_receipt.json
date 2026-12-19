@@ -1,0 +1,8 @@
+{
+  "source": "/home/jeff/models/dsv41-raw/diffbot_exl3_3bpw",
+  "destination": "/mnt/llamas/DeepSeek-V4.1-Flash-1214/raw/diffbot_exl3_3bpw",
+  "bytes": 212267727281,
+  "gib": 197.6897,
+  "elapsed_s": 926,
+  "avg_MBps": 229.23
+}

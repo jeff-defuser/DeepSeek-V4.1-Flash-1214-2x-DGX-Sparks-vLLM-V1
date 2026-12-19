@@ -1,0 +1,38 @@
+# asus (gx10-3896) qwen4-35b-fp8 Safe Handover & 1-Command Rollback Receipt
+Captured: 2026-12-15 (prior to pausing qwen4-35b-fp8 for Surgical V3-DSV41 M4 TP=2 window)
+
+Container ID: ab050a638330cb976880fd85143531e3a13e04882a7e6a2b55ccbd451a641470
+Image: qwen4-surgical-v2.31:golden (sha256:6bb96cfe6be0c244e2b6b5c93a8ee8388994d1c38fd9b3bd767ecfa3837b595e)
+Status at capture: running (StartedAt: 2026-12-13T04:35:48.069752143Z)
+RestartPolicy: {'Name': 'no', 'MaximumRetryCount': 0}
+NetworkMode: host
+IpcMode: host
+CpusetCpus: 5-9,15-19
+SecurityOpt: ['label=disable']
+Mounts: [
+  {
+    "Source": "/home/jeff/models/Qwen4-35B-A3B-FP8-uncensored",
+    "Destination": "/model",
+    "RW": false
+  },
+  {
+    "Source": "/home/jeff/models/Qwen4-35B-A3B-Dflash2",
+    "Destination": "/drafter",
+    "RW": false
+  },
+  {
+    "Source": "/home/jeff/.cache/qwen4-surgical-v21-golden-jit",
+    "Destination": "/cache/jit",
+    "RW": true
+  }
+]
+
+## Authoritative User Systemd Unit on `asus`:
+Unit file: /home/jeff/.config/systemd/user/qwen4-35b-fp8.service
+Pause for M4 window:
+  ssh asus "systemctl --user stop qwen4-35b-fp8.service"
+1-Command Restore after M4 window:
+  ssh asus "systemctl --user start qwen4-35b-fp8.service"
+
+## Full Docker Run Command (backup reference from unit / inspect):
+docker run -d --name qwen4-35b-fp8 --restart no --network host --ipc host --gpus all --cpuset-cpus='5-9,15-19' --security-opt label=disable -v /home/jeff/models/Qwen4-35B-A3B-FP8-uncensored:/model:ro -v /home/jeff/models/Qwen4-35B-A3B-Dflash2:/drafter:ro -v /home/jeff/.cache/qwen4-surgical-v21-golden-jit:/cache/jit -e 'TRITON_CACHE_DIR=/cache/jit/triton' -e 'QWEN4_O2_DENSE_TC=1' -e 'TORCH_EXTENSIONS_DIR=/cache/jit/torch_extensions' -e 'QWEN4_PLE_AIO_ASYNC=1' -e 'QWEN4_PLE_AIO_THREADS=4' -e 'QWEN4_ODIRECT_LOAD=1' -e 'VLLM_USE_RUST_FRONTEND=1' -e 'VLLM_CACHE_ROOT=/cache/jit/vllm' -e 'FLASHINFER_WORKSPACE_BASE=/cache/jit/flashinfer' -e 'QWEN4_CUTEDSL_DISK_CACHE=1' -e 'QWEN4_O1_MOE_W8A16=1' -e 'QWEN4_O1_MAX_M=20' -e 'QWEN4_T22_PREFILL_MOE=1' -e 'TRANSFORMERS_OFFLINE=1' -e 'DG_JIT_CACHE_DIR=/cache/jit/deepgemm' -e 'QWEN4_PLE_AIO=1' -e 'QWEN4_PLE_AIO_ASYNC_MIN_TOKENS=257' -e 'QWEN4_O6_DFLASH2_FAST=1' -e 'QWEN4_O6_CONV_EDGE=0' -e 'VLLM_ENGINE_READY_TIMEOUT_S=1800' -e 'QWEN4_T22_MIN_M=2048' -e 'QWEN4_T21_HYBRID_DENSE=' -e 'TORCHINDUCTOR_CACHE_DIR=/cache/jit/inductor' -e 'XDG_CACHE_HOME=/cache/jit/xdg' -e 'VLLM_QWEN4_PACKED_BLOCK_SIZE=1024' -e 'QWEN4_PLE_AIO_QD=64' -e 'QWEN4_T22_BM_MODE=0' -e 'QWEN4_DFLASH_AUX_MODE=post_mix' -e 'HF_HUB_OFFLINE=1' -e 'CUTE_DSL_CACHE_DIR=/cache/jit/cutedsl' -e 'B12X_COMPILE_CACHE_DIR=/cache/jit/b12x' -e 'VLLM_QWEN4_MIN_MAMBA_STATES_PER_BLOCK=4' -e 'NVARCH=sbsa' -e 'CRIU_CUDA_PLUGIN_DIR=/usr/local/lib/criu' -e 'UV_HTTP_TIMEOUT=500' -e 'UV_INDEX_STRATEGY=unsafe-best-match' -e 'UV_LINK_MODE=copy' -e 'UV_PYTHON_INSTALL_DIR=/opt/uv/python' -e 'UV_CACHE_DIR=/opt/uv/cache' -e 'UV_COMPILE_BYTECODE=1' -e 'UV_OVERRIDE=/etc/uv-overrides.txt' -e 'VLLM_ENABLE_CUDA_COMPATIBILITY=0' -e 'VLLM_CUDA_COMPATIBILITY_PATH=/usr/local/cuda/compat' -e 'TORCH_CUDA_ARCH_LIST=7.5 8.0 8.6 8.9 9.0 10.0 11.0 12.0' -e 'VLLM_USAGE_SOURCE=production-docker-image' -e 'VLLM_BUILD_COMMIT=f247de72ba79b767ef778ec3b8ae042f77f56c13' -e 'VLLM_BUILD_PIPELINE=release' -e 'VLLM_BUILD_URL=' -e 'VLLM_IMAGE_TAG=vllm/vllm-openai:qwen4' qwen4-surgical-v2.31:golden '/model' '--served-model-name' 'aj-local' 'Qwen4-35B-A3B' 'Qwen4-35B-A3B-FP8' 'Qwen/Qwen4-35B-A3B-FP8' '--host' '127.0.0.1' '--port' '18301' '--trust-remote-code' '--hf-overrides' '{"text_config":{"num_experts_per_tok": 12}}' '--tensor-parallel-size' '1' '--kv-cache-dtype' 'fp8' '--attention-config.indexer_kv_dtype' 'fp8' '--mamba-ssm-cache-dtype' 'float16' '--gpu-memory-utilization' '0.75' '--max-model-len' '1048576' '--max-num-batched-tokens' '8192' '--enable-prefix-caching' '--disable-flashinfer-autotune' '--moe-backend' 'triton' '--skip-mm-profiling' '--enable-auto-tool-choice' '--tool-call-parser' 'qwen4' '--reasoning-parser' 'qwen4' '--engram-config' '{"disk_offload": true}' '--compilation-config' '{"cudagraph_mode":"FULL_AND_PIECEWISE","prefill_cudagraph_capture_token_sizes":[1,2,4,8,16,32,64,128,256],"decode_cudagraph_capture_request_sizes":[1,2,4,8,16]}' '--speculative-config' '{"method":"dflash","model":"/drafter","num_speculative_tokens":7,"kv_cache_dtype":"bfloat16","draft_lm_head_quantization":"nvfp4","num_speculative_tokens_per_batch_size":[[1,2,7],[3,4,4],[5,256,3]],"quantization_config":{"targets":{"re:.*[.]mlp[.](gate_up_proj|down_proj)$":"nvfp4_weight_only","re:.*[.]fc$":"nvfp4_weight_only","re:.*[.]self_attn[.](qkv_proj|o_proj)$":"fp8_per_block"}}}'

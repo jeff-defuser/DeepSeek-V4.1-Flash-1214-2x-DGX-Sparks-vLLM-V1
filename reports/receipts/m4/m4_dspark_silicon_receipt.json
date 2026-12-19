@@ -1,0 +1,87 @@
+{
+  "device": "NVIDIA GB10",
+  "dspark_meta_zero_waste_alias": {
+    "embed_tokens_device_pre_alias": "meta",
+    "lm_head_device_pre_alias": "meta",
+    "cuda_peak_saved_gib": 1.233,
+    "verified": true
+  },
+  "dspark_full_decode_cg_hook_installed": true,
+  "dynamic_k_schedule_verified": {
+    "c=1": {
+      "surgical_gearbox_k": 5,
+      "vllm_spec_config_k": 5,
+      "max_verify_M": 6
+    },
+    "c=2": {
+      "surgical_gearbox_k": 5,
+      "vllm_spec_config_k": 5,
+      "max_verify_M": 12
+    },
+    "c=3": {
+      "surgical_gearbox_k": 3,
+      "vllm_spec_config_k": 3,
+      "max_verify_M": 12
+    },
+    "c=4": {
+      "surgical_gearbox_k": 3,
+      "vllm_spec_config_k": 3,
+      "max_verify_M": 16
+    },
+    "c=5": {
+      "surgical_gearbox_k": 0,
+      "vllm_spec_config_k": 0,
+      "max_verify_M": 5
+    },
+    "c=8": {
+      "surgical_gearbox_k": 0,
+      "vllm_spec_config_k": 0,
+      "max_verify_M": 8
+    }
+  },
+  "odirect_load_and_pwal_s": 2.799,
+  "loader_log": [
+    "[SurgicalV3] Trimmed RoPE cos_sin_cache to 132096 positions (reclaimed 223.8 MiB on rank=1)",
+    "[SurgicalV3] O_DIRECT DSpark load rank=1/2: 99/101 params (3.81 GiB) in 0.81s (5.03 GB/s), Cached_delta=+0.3 MiB, Swap_delta=+0.0 MiB, MemAvail=108.24 GiB, cuda_alloc=4.09 GiB, cuda_resv=4.13 GiB"
+  ],
+  "uma_accounting": {
+    "before_dspark": {
+      "mem_avail_gib": 112.744,
+      "cached_mib": 2732.14,
+      "swap_used_mib": 84.32,
+      "cuda_alloc_gib": 0.0,
+      "cuda_resv_gib": 0.0
+    },
+    "after_init": {
+      "mem_avail_gib": 108.279,
+      "cached_mib": 2928.23,
+      "swap_used_mib": 84.15,
+      "cuda_alloc_gib": 4.087,
+      "cuda_resv_gib": 4.135
+    },
+    "after_odirect_load": {
+      "mem_avail_gib": 108.24,
+      "cached_mib": 2928.56,
+      "swap_used_mib": 84.15,
+      "cuda_alloc_gib": 4.087,
+      "cuda_resv_gib": 4.135
+    },
+    "after_process_weights_after_loading": {
+      "mem_avail_gib": 106.955,
+      "cached_mib": 3024.36,
+      "swap_used_mib": 84.02,
+      "cuda_alloc_gib": 4.134,
+      "cuda_resv_gib": 4.787
+    },
+    "total_dspark_uma_footprint_gib": 5.789,
+    "cached_delta_mib": 0.33,
+    "swap_delta_mib": -0.3
+  },
+  "stage_a_40l_plus_dspark_uma_verdict": {
+    "asus_40l_target_free_gib": 3.8,
+    "msi_40l_target_free_gib": 4.95,
+    "dspark_required_uma_gib": 5.789,
+    "fits_40l_stage_a_without_swap": false,
+    "m5_stage_b_waterfill_target_savings_gib_per_rank": ">= 5.5 GiB/rank (brings 40L Target+DSpark+KV+CG to <= 116.5 GiB on asus, >= 5.0 GiB free, 0.0 MiB swap)"
+  }
+}

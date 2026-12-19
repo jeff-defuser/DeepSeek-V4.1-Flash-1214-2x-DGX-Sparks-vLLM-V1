@@ -1,0 +1,152 @@
+{
+  "K": 5120,
+  "N": 1152,
+  "source_real_shard": "/home/jeff/models/dsv41-stage-a-rank1/model-00003-of-00046.safetensors",
+  "min_cosine_sim": 0.999915,
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "real_L0_3b_hybrid_M1_k6",
+      "M": 1,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999998,
+      "rel_l2": 0.001755,
+      "max_abs_diff": 0.00377,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "real_L0_3b_hybrid_M6_k6",
+      "M": 6,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999999,
+      "rel_l2": 0.00172,
+      "max_abs_diff": 0.00478,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "real_L0_3b_hybrid_M12_k8",
+      "M": 12,
+      "top_k": 8,
+      "path": "hybrid",
+      "cosine_sim": 0.999998,
+      "rel_l2": 0.001734,
+      "max_abs_diff": 0.00696,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "real_L0_3b_hybrid_M4_k12",
+      "M": 4,
+      "top_k": 12,
+      "path": "hybrid",
+      "cosine_sim": 0.999998,
+      "rel_l2": 0.001754,
+      "max_abs_diff": 0.00765,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "real_L0_3b_hybrid_M24_k1",
+      "M": 24,
+      "top_k": 1,
+      "path": "hybrid",
+      "cosine_sim": 0.999998,
+      "rel_l2": 0.001765,
+      "max_abs_diff": 0.01581,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "real_L0_3b_prefill_M256_k6",
+      "M": 256,
+      "top_k": 6,
+      "path": "prefill",
+      "cosine_sim": 0.999931,
+      "rel_l2": 0.011726,
+      "max_abs_diff": 0.02807,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "nvfp4_hybrid_M1_k6",
+      "M": 1,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999997,
+      "rel_l2": 0.002468,
+      "max_abs_diff": 0.02444,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "nvfp4_hybrid_M6_k6",
+      "M": 6,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999997,
+      "rel_l2": 0.002376,
+      "max_abs_diff": 0.03345,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "nvfp4_prefill_M256_k6",
+      "M": 256,
+      "top_k": 6,
+      "path": "prefill",
+      "cosine_sim": 0.999916,
+      "rel_l2": 0.012988,
+      "max_abs_diff": 0.1564,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_3tier_hybrid_M1_k6",
+      "M": 1,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999998,
+      "rel_l2": 0.00196,
+      "max_abs_diff": 0.00484,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_3tier_hybrid_M6_k6",
+      "M": 6,
+      "top_k": 6,
+      "path": "hybrid",
+      "cosine_sim": 0.999997,
+      "rel_l2": 0.002303,
+      "max_abs_diff": 0.01886,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_3tier_hybrid_M24_k8",
+      "M": 24,
+      "top_k": 8,
+      "path": "hybrid",
+      "cosine_sim": 0.999997,
+      "rel_l2": 0.002325,
+      "max_abs_diff": 0.02456,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_3tier_prefill_M256_k6",
+      "M": 256,
+      "top_k": 6,
+      "path": "prefill",
+      "cosine_sim": 0.999915,
+      "rel_l2": 0.013045,
+      "max_abs_diff": 0.11291,
+      "determinism_max_diff": 0.0,
+      "passed": true
+    }
+  ]
+}

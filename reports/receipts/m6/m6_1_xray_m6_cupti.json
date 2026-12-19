@@ -1,0 +1,267 @@
+{
+  "trace_path": "/home/jeff/.gemini/antigravity/brain/ac96e1d4-85c9-40bb-87b2-cbac069a94e5/scratch/prof/xray_m6_dspark_dp0_pp0_tp0_pcp0_dcp0_ep0_rank0.1797408573225113792.pt.trace.json.gz",
+  "full_steps_measured": 7,
+  "total_route_group_calls": 320,
+  "step_wall_ms_mean": 128.747,
+  "per_step_wall_ms": [
+    131.512,
+    129.229,
+    124.316,
+    125.714,
+    127.898,
+    129.759,
+    132.802
+  ],
+  "gpu_busy_union_ms_per_step": 125.376,
+  "gpu_idle_gap_ms_per_step": 3.371,
+  "nccl_allreduce_calls_per_step": 88.0,
+  "nccl_allreduce_ms_per_step": 11.108,
+  "nccl_allgather_calls_per_step": 6.0,
+  "nccl_allgather_ms_per_step": 0.738,
+  "categories": {
+    "a_surgical_hybrid_moe": {
+      "sum_ms_per_step": 46.005,
+      "union_ms_per_step": 46.005,
+      "calls_per_step": 280.0
+    },
+    "b_sparse_mla_indexer_woa": {
+      "sum_ms_per_step": 1.581,
+      "union_ms_per_step": 1.581,
+      "calls_per_step": 244.0
+    },
+    "c_mxfp8_linears_shared_misc": {
+      "sum_ms_per_step": 73.357,
+      "union_ms_per_step": 69.344,
+      "calls_per_step": 948.29
+    },
+    "d_mhc_tilelang": {
+      "sum_ms_per_step": 2.171,
+      "union_ms_per_step": 2.171,
+      "calls_per_step": 177.0
+    },
+    "e_nccl_ar_and_engram": {
+      "sum_ms_per_step": 11.867,
+      "union_ms_per_step": 11.867,
+      "calls_per_step": 99.0
+    },
+    "f_breakable_cg_dispatch_and_gpu_idle_gaps": {
+      "ms_per_step": 3.371,
+      "cudaGraphLaunch_calls_per_step": 45.0,
+      "cudaGraphLaunch_cpu_ms_per_step": 24.563,
+      "cuda_sync_calls_per_step": 2.0,
+      "cuda_sync_cpu_ms_per_step": 163.183
+    }
+  },
+  "top_30_kernels": [
+    {
+      "kernel": "_ZN7cutlass13device_kernelIN10flashinfer4gemm54DeviceGemmMxfp8GemmSm120___nv_bfloat16_128_32_128false9Sm12xOnl",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 226.86,
+      "ms_per_step": 52.232,
+      "avg_us": 230.24
+    },
+    {
+      "kernel": "surgical::moe_hybrid_gate_up_sm121_kernel(__nv_bfloat16 const*, int, int, surgical::HybridWeights, surgical::H",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 30.251,
+      "avg_us": 756.27
+    },
+    {
+      "kernel": "surgical::moe_hybrid_down_sm121_kernel(int, int, surgical::HybridWeights, surgical::HybridWorkspace)",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 14.072,
+      "avg_us": 351.81
+    },
+    {
+      "kernel": "ncclDevKernel_AllReduce_bf16_RING(ncclDevKernelArgsStorage<4096ul>)",
+      "category": "e_nccl_ar_and_engram",
+      "calls_per_step": 88.0,
+      "ms_per_step": 11.108,
+      "avg_us": 126.23
+    },
+    {
+      "kernel": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8>(cutlass_80_wmma_te",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 43.0,
+      "ms_per_step": 7.203,
+      "avg_us": 167.51
+    },
+    {
+      "kernel": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_te",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 2.0,
+      "ms_per_step": 5.358,
+      "avg_us": 2679.18
+    },
+    {
+      "kernel": "mhc_fused_tilelang_kernel",
+      "category": "d_mhc_tilelang",
+      "calls_per_step": 82.0,
+      "ms_per_step": 1.564,
+      "avg_us": 19.08
+    },
+    {
+      "kernel": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x1_tn_align8>(cutlass_80_wmma_te",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 5.0,
+      "ms_per_step": 1.357,
+      "avg_us": 271.36
+    },
+    {
+      "kernel": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensoro",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 47.0,
+      "ms_per_step": 1.212,
+      "avg_us": 25.79
+    },
+    {
+      "kernel": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, ",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 47.0,
+      "ms_per_step": 1.087,
+      "avg_us": 23.14
+    },
+    {
+      "kernel": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 2304u, 5120u, 128u, 32u, 128u, 128u, 128u, 128u, 128u, 128u, ",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 3.0,
+      "ms_per_step": 1.023,
+      "avg_us": 341.01
+    },
+    {
+      "kernel": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x1_tn_align8>(cutlass_80_wmma_te",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 12.0,
+      "ms_per_step": 1.01,
+      "avg_us": 84.19
+    },
+    {
+      "kernel": "void flashinfer::sparse_mla_sm120::sparse_mla_decode_dsv4_kernel<(ModelType)1, 32, Fp8DecodeGatherSchedule, fa",
+      "category": "b_sparse_mla_indexer_woa",
+      "calls_per_step": 43.0,
+      "ms_per_step": 0.973,
+      "avg_us": 22.62
+    },
+    {
+      "kernel": "ncclDevKernel_AllGather_RING(ncclDevKernelArgsStorage<4096ul>)",
+      "category": "e_nccl_ar_and_engram",
+      "calls_per_step": 6.0,
+      "ms_per_step": 0.738,
+      "avg_us": 123.03
+    },
+    {
+      "kernel": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensor",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 176.0,
+      "ms_per_step": 0.664,
+      "avg_us": 3.77
+    },
+    {
+      "kernel": "surgical::hybrid_prep_x_rot_sm121_kernel(__nv_bfloat16 const*, int, surgical::HybridWeights, surgical::HybridW",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.636,
+      "avg_us": 15.91
+    },
+    {
+      "kernel": "_dsv4_topk_kernel",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.587,
+      "avg_us": 14.68
+    },
+    {
+      "kernel": "mhc_pre_big_fuse_with_norm_tilelang_kernel",
+      "category": "d_mhc_tilelang",
+      "calls_per_step": 86.0,
+      "ms_per_step": 0.497,
+      "avg_us": 5.78
+    },
+    {
+      "kernel": "surgical::hybrid_post_swiglu_sm121_kernel(int, float, surgical::HybridWeights, surgical::HybridWorkspace)",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.433,
+      "avg_us": 10.83
+    },
+    {
+      "kernel": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 5120u, 1152u, 128u, 32u, 128u, 128u, 128u, 128u, 128u, 128u, ",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 3.0,
+      "ms_per_step": 0.412,
+      "avg_us": 137.38
+    },
+    {
+      "kernel": "surgical::group_routes_sm121_kernel(int const*, unsigned char const*, int const*, int, int, int, int*, int*, u",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.287,
+      "avg_us": 7.17
+    },
+    {
+      "kernel": "surgical::hybrid_post_down_had_sm121_kernel(int, surgical::HybridWeights, surgical::HybridWorkspace)",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.221,
+      "avg_us": 5.51
+    },
+    {
+      "kernel": "void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 43.0,
+      "ms_per_step": 0.174,
+      "avg_us": 4.05
+    },
+    {
+      "kernel": "void vllm::deepseek_v4_fused_ops::fusedDeepseekV4QNormRopeKVRopeQuantInsertKernel<c10::BFloat16, 32, false, fa",
+      "category": "b_sparse_mla_indexer_woa",
+      "calls_per_step": 43.0,
+      "ms_per_step": 0.157,
+      "avg_us": 3.64
+    },
+    {
+      "kernel": "void flashinfer::sparse_mla_sm120::sparse_mla_decode_dsv4_merge_kernel<32, 512, 64, 8, false>(__nv_bfloat16 co",
+      "category": "b_sparse_mla_indexer_woa",
+      "calls_per_step": 43.0,
+      "ms_per_step": 0.139,
+      "avg_us": 3.22
+    },
+    {
+      "kernel": "surgical::moe_hybrid_reduce_topk_sm121_kernel(__half const*, int const*, float const*, __nv_bfloat16*, int, in",
+      "category": "a_surgical_hybrid_moe",
+      "calls_per_step": 40.0,
+      "ms_per_step": 0.105,
+      "avg_us": 2.63
+    },
+    {
+      "kernel": "_q_kv_norm_quant_kernel",
+      "category": "b_sparse_mla_indexer_woa",
+      "calls_per_step": 43.0,
+      "ms_per_step": 0.094,
+      "avg_us": 2.18
+    },
+    {
+      "kernel": "Kernel",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 50.0,
+      "ms_per_step": 0.091,
+      "avg_us": 1.82
+    },
+    {
+      "kernel": "_silu_mul_quant_fp8_packed_kernel",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 3.0,
+      "ms_per_step": 0.09,
+      "avg_us": 29.92
+    },
+    {
+      "kernel": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*",
+      "category": "c_mxfp8_linears_shared_misc",
+      "calls_per_step": 48.0,
+      "ms_per_step": 0.086,
+      "avg_us": 1.79
+    }
+  ]
+}

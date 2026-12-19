@@ -1,0 +1,7 @@
+{
+  "image_tag": "dsv41-surgical-v3:golden",
+  "msi_sha256": "sha256:145bf6f5bcb4e3b652e0109f66af4aca84086686d23d7bea6a41142327b675c3",
+  "asus_sha256": "sha256:145bf6f5bcb4e3b652e0109f66af4aca84086686d23d7bea6a41142327b675c3",
+  "digests_match": true,
+  "cx7_transfer_seconds": 148
+}

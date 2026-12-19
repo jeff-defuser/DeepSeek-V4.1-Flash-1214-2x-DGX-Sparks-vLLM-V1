@@ -1,0 +1,601 @@
+{
+  "endpoint": "https://hf-mirror.com",
+  "host": "msi (direct wired enP7s7, 0 MB via omarchy)",
+  "total_files": 59,
+  "verified_files": 59,
+  "missing_or_mismatch": [],
+  "total_bytes": 426083584294,
+  "total_gib": 396.8213,
+  "files": [
+    {
+      "group": "deepseek_1214",
+      "path": "LICENSE",
+      "size": 1084,
+      "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.75,
+      "hash_s": 0.0,
+      "avg_MBps": 0.0
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "config.json",
+      "size": 3311,
+      "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.68,
+      "hash_s": 0.0,
+      "avg_MBps": 0.0
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "encoding/README.md",
+      "size": 12901,
+      "sha256": "f1d7b98f9968bccf38f8c97237eec4c10a3a8f9ad2592063b8db14cd6e26e4ed",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.76,
+      "hash_s": 0.0,
+      "avg_MBps": 0.01
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "encoding/encoding.py",
+      "size": 43858,
+      "sha256": "bd194ea0bb5f65f0ceb16d9c7264edcc78e7abfee39b3722d943813626c5487f",
+      "status": "downloaded_verified",
+      "elapsed_s": 2.02,
+      "hash_s": 0.0,
+      "avg_MBps": 0.02
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "encoding/test_encoding.py",
+      "size": 24139,
+      "sha256": "df2ac146c17a2fcab17143a3fa7b756a4b272f3b6eb9f6d92ca2a4d9252c2058",
+      "status": "downloaded_verified",
+      "elapsed_s": 2.11,
+      "hash_s": 0.0,
+      "avg_MBps": 0.01
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model.safetensors.index.json",
+      "size": 7470294,
+      "sha256": "defec104573adef334cdd62afa003f4b939dbfdd5b027c1b429b040a6972e05e",
+      "status": "downloaded_verified",
+      "elapsed_s": 3.62,
+      "hash_s": 0.01,
+      "avg_MBps": 2.06
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "tokenizer.json",
+      "size": 6367257,
+      "sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+      "status": "downloaded_verified",
+      "elapsed_s": 3.46,
+      "hash_s": 0.01,
+      "avg_MBps": 1.84
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "tokenizer_config.json",
+      "size": 801,
+      "sha256": "6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.96,
+      "hash_s": 0.0,
+      "avg_MBps": 0.0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "LICENSE",
+      "size": 1084,
+      "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.86,
+      "hash_s": 0.0,
+      "avg_MBps": 0.0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "config.json",
+      "size": 4667,
+      "sha256": "bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da",
+      "status": "downloaded_verified",
+      "elapsed_s": 1.75,
+      "hash_s": 0.0,
+      "avg_MBps": 0.0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model.safetensors.index.json",
+      "size": 14587770,
+      "sha256": "b1541432d84a4ea1a831a34910194172969aa19f602d5a81ca32dcc834057d46",
+      "status": "downloaded_verified",
+      "elapsed_s": 3.53,
+      "hash_s": 0.01,
+      "avg_MBps": 4.13
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00001-of-00048.safetensors",
+      "size": 148030088,
+      "sha256": "17a6baca72a616b1de7f0764b0a28795d8478f4e87542b98a3255916963afab5",
+      "status": "downloaded_verified",
+      "elapsed_s": 7.31,
+      "hash_s": 0.09,
+      "avg_MBps": 20.25
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00002-of-00048.safetensors",
+      "size": 1323858272,
+      "sha256": "c388fc7b24d9ebb91ce7867ddb3209aa3f198313b0db24f9f393ede6f1b9ada6",
+      "status": "downloaded_verified",
+      "elapsed_s": 43.13,
+      "hash_s": 0.8,
+      "avg_MBps": 30.69
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00043-of-00048.safetensors",
+      "size": 1323837624,
+      "sha256": "e9de22078362651dfacdf0ecebff2699c33653983446eef678b522227479dedc",
+      "status": "downloaded_verified",
+      "elapsed_s": 46.98,
+      "hash_s": 0.8,
+      "avg_MBps": 28.18
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00044-of-00048.safetensors",
+      "size": 2652728736,
+      "sha256": "bcd15715bae3ddf00fd24d85e3291785a61de8bedaf987edc0ee44c7ca70baf1",
+      "status": "downloaded_verified",
+      "elapsed_s": 78.61,
+      "hash_s": 1.7,
+      "avg_MBps": 33.75
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00045-of-00048.safetensors",
+      "size": 2573998176,
+      "sha256": "03776448a589f3c54040c13992d6861c9a97863c06f9e3e1e6594bc789b51d6e",
+      "status": "downloaded_verified",
+      "elapsed_s": 60.14,
+      "hash_s": 1.58,
+      "avg_MBps": 42.8
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00046-of-00048.safetensors",
+      "size": 2706402896,
+      "sha256": "2e165d944b2cbec1792e8187f938c2e14fdb4e8e38c6361b989050702e1914d1",
+      "status": "downloaded_verified",
+      "elapsed_s": 59.3,
+      "hash_s": 1.64,
+      "avg_MBps": 45.64
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00003-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "a48ed4b2e34b4552bc977744e516fed870fa1f676c2ad7ee5731c33cada0b591",
+      "status": "downloaded_verified",
+      "elapsed_s": 109.94,
+      "hash_s": 3.31,
+      "avg_MBps": 48.29
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00004-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "f402d30a1a18137e3b15cb7ef11b66e897e9b228b76ab9ba9a3fde40fc1c76da",
+      "status": "downloaded_verified",
+      "elapsed_s": 105.31,
+      "hash_s": 3.25,
+      "avg_MBps": 50.42
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00005-of-00048.safetensors",
+      "size": 5325614304,
+      "sha256": "4fbf2bc5c61e0817c3cf569614668703468967f747f87f36bdc0680ac4638222",
+      "status": "downloaded_verified",
+      "elapsed_s": 207.29,
+      "hash_s": 3.24,
+      "avg_MBps": 25.69
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00006-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "ce26c3985dded29c6a0aebd2508d92cb7cccab975255206b1cf0b604816ce1a7",
+      "status": "downloaded_verified",
+      "elapsed_s": 230.71,
+      "hash_s": 3.27,
+      "avg_MBps": 23.01
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00007-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "7aab35ccac31c3e7dd2eb6e22186dc115abf5e9fa4d99e0520fe78539ae954f4",
+      "status": "downloaded_verified",
+      "elapsed_s": 271.11,
+      "hash_s": 3.26,
+      "avg_MBps": 19.58
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00008-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "86bb6395c763cfe8ff7be66f6f13f143d22d33ef6b49f4628984c8d29fed551e",
+      "status": "downloaded_verified",
+      "elapsed_s": 274.58,
+      "hash_s": 3.25,
+      "avg_MBps": 19.34
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00009-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "3c85c90f9270d45890de21b5a0bd77025bbf2b897db4efcd486827920d742868",
+      "status": "downloaded_verified",
+      "elapsed_s": 232.29,
+      "hash_s": 3.3,
+      "avg_MBps": 22.86
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00010-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "fbef96ce4c27ba3e724cbd9ee505a5618c7bd77c4e627e56b65f681483454f3d",
+      "status": "downloaded_verified",
+      "elapsed_s": 248.68,
+      "hash_s": 3.27,
+      "avg_MBps": 21.35
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00011-of-00048.safetensors",
+      "size": 5325614304,
+      "sha256": "aee5472e071337cb68a08b1689d6c2da4bb8b39f637c3fd0939ff9aac50a642b",
+      "status": "downloaded_verified",
+      "elapsed_s": 334.65,
+      "hash_s": 3.25,
+      "avg_MBps": 15.91
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00012-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "9f038fc6f76e3720b54b08c234f582edb9201fd6b5bdc93bdad69516e383db1b",
+      "status": "downloaded_verified",
+      "elapsed_s": 270.03,
+      "hash_s": 3.36,
+      "avg_MBps": 19.66
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00013-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "8ed7fd77fa6db823e7ca1c700bdc63eeba5975ba5f5f92124f668122bc2f20b6",
+      "status": "downloaded_verified",
+      "elapsed_s": 407.73,
+      "hash_s": 3.37,
+      "avg_MBps": 13.02
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00014-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "e5cb8dcd74c31db2f7e5bd176f7f21c8f840c80eb5a87cb3a9743362a61bf9ae",
+      "status": "downloaded_verified",
+      "elapsed_s": 229.93,
+      "hash_s": 3.33,
+      "avg_MBps": 23.09
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00015-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "d0e5c8ea4e4fda76d17a2d827b8757fc2647199119b8b875a371c14fa68f7f38",
+      "status": "downloaded_verified",
+      "elapsed_s": 301.91,
+      "hash_s": 3.35,
+      "avg_MBps": 17.59
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00016-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "760d3306592bdcad3c83fad4b6e8f73e6f8da4f90b7e075019eca6936403e9eb",
+      "status": "downloaded_verified",
+      "elapsed_s": 336.66,
+      "hash_s": 3.28,
+      "avg_MBps": 15.77
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00017-of-00048.safetensors",
+      "size": 5325618960,
+      "sha256": "cf5b233320119369f2e9016c5cb573d9b8a665cf9fa4c479ba95ea549fa1da6b",
+      "status": "downloaded_verified",
+      "elapsed_s": 283.68,
+      "hash_s": 3.3,
+      "avg_MBps": 18.77
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00018-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "d01a3b97c8ea87b79edf69e1b4f183a09df20657459ac48fed0c62e3051f80cd",
+      "status": "downloaded_verified",
+      "elapsed_s": 349.75,
+      "hash_s": 3.3,
+      "avg_MBps": 15.18
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00019-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "18aca39493b1a11b9ff0d63447c4b89a68437a23b9c3322b97e53d24c58fdb07",
+      "status": "downloaded_verified",
+      "elapsed_s": 353.51,
+      "hash_s": 3.25,
+      "avg_MBps": 15.02
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00020-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "409eb4406b320b404781ec00122201c3dc003e0a754aa863af02c85094de0ed0",
+      "status": "downloaded_verified",
+      "elapsed_s": 329.34,
+      "hash_s": 3.29,
+      "avg_MBps": 16.12
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00021-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "a1a1e41523d0fd1f6a56653f9ed1028799223ed0315013a378bdb844063737d4",
+      "status": "downloaded_verified",
+      "elapsed_s": 295.07,
+      "hash_s": 3.3,
+      "avg_MBps": 17.99
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00022-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "f540d14143f2e5d03317f563b98d8dfedcea439a1dc19ab23632f9c5b4de0740",
+      "status": "downloaded_verified",
+      "elapsed_s": 373.86,
+      "hash_s": 3.31,
+      "avg_MBps": 14.2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00023-of-00048.safetensors",
+      "size": 5320375952,
+      "sha256": "85f0aa168003c3b8266869fcaeb3e02de6f53dfbcf3cb81836162f00fab60dd6",
+      "status": "downloaded_verified",
+      "elapsed_s": 325.69,
+      "hash_s": 3.29,
+      "avg_MBps": 16.34
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00024-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "ede46d5f40bc9593db003ef8be1706c5c40ee3fe8ad3f9766dd920e5f5a8e0d8",
+      "status": "downloaded_verified",
+      "elapsed_s": 198.44,
+      "hash_s": 3.78,
+      "avg_MBps": 26.76
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00025-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "bd8f6a53c36317a5b63cd6919dbd87d782978f64ea2d66da2ddd415b73e467da",
+      "status": "downloaded_verified",
+      "elapsed_s": 244.62,
+      "hash_s": 4.97,
+      "avg_MBps": 21.7
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00026-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "e8a9aa16b27df25a5d56c1af470fa29b34ce399dfcf316f9be7ee89bde396742",
+      "status": "downloaded_verified",
+      "elapsed_s": 251.75,
+      "hash_s": 3.28,
+      "avg_MBps": 21.09
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00027-of-00048.safetensors",
+      "size": 5315000288,
+      "sha256": "aa4baa85612b12e12380405373c82137adc11178109f1c5a96f10cfbec8aebc0",
+      "status": "downloaded_verified",
+      "elapsed_s": 247.81,
+      "hash_s": 3.27,
+      "avg_MBps": 21.45
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00028-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "36932e54b575fdf16c5e3bda258c1f44a1392dac9d2d9cfe35eabf4df5f9fed0",
+      "status": "downloaded_verified",
+      "elapsed_s": 255.78,
+      "hash_s": 3.23,
+      "avg_MBps": 20.76
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00029-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "5bae374e259abe74bb15d95043807d570b80a821d5f12b08af8420d5ba4cff6e",
+      "status": "downloaded_verified",
+      "elapsed_s": 251.55,
+      "hash_s": 3.28,
+      "avg_MBps": 21.11
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00030-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "95b37d49ec7b7ed6db0f79022921babde6062ee9423f65bf3558a00a78cb6dcb",
+      "status": "downloaded_verified",
+      "elapsed_s": 266.39,
+      "hash_s": 3.32,
+      "avg_MBps": 19.93
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00031-of-00048.safetensors",
+      "size": 5315000288,
+      "sha256": "a899e7ed66a96c2993a798d94ffaa9e96c0911d8212fc68a0a8a2d2c78d8065e",
+      "status": "downloaded_verified",
+      "elapsed_s": 242.09,
+      "hash_s": 3.23,
+      "avg_MBps": 21.95
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00032-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "07b2141e6a5f8d579416e0e81ba73151a882c3d0e5703abbd5f0532845ab9ab6",
+      "status": "downloaded_verified",
+      "elapsed_s": 244.04,
+      "hash_s": 3.22,
+      "avg_MBps": 21.76
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00033-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "5aa452b7a44912dc087bcb14ad397fe7956d38bf04868d9f91bb658ca7265ec9",
+      "status": "downloaded_verified",
+      "elapsed_s": 242.16,
+      "hash_s": 3.25,
+      "avg_MBps": 21.93
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00034-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "7c863e15a58fcd966d7f981738fbf02bd1159af3386f5ccfd2954f4af9e16c2a",
+      "status": "downloaded_verified",
+      "elapsed_s": 266.21,
+      "hash_s": 3.24,
+      "avg_MBps": 19.94
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00035-of-00048.safetensors",
+      "size": 5289296568,
+      "sha256": "b43d0cd07606d28e6cbb1e99bce2e239ef1568a8097a7a81b1ef3017a837d805",
+      "status": "downloaded_verified",
+      "elapsed_s": 220.63,
+      "hash_s": 3.26,
+      "avg_MBps": 23.97
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00036-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "d928441519e6a21a72ee3939235865bcb9bfd93b30f7cd146309916dd2c60f42",
+      "status": "downloaded_verified",
+      "elapsed_s": 229.12,
+      "hash_s": 3.25,
+      "avg_MBps": 23.06
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00037-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "c58d8252a80cd04bd0f9dddb8827729132af238e83e46aa4a2676b9184c850cd",
+      "status": "downloaded_verified",
+      "elapsed_s": 254.82,
+      "hash_s": 3.27,
+      "avg_MBps": 20.74
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00038-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "3d52d92358002d7ac1cd3457364ad5555d8e5916aa2b4f82cb85c2bcfeab611c",
+      "status": "downloaded_verified",
+      "elapsed_s": 258.12,
+      "hash_s": 3.21,
+      "avg_MBps": 20.47
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00039-of-00048.safetensors",
+      "size": 5289296568,
+      "sha256": "cb2d5677647eada439e25979d825b5b3ed1e2d3096de5dab8cf645c2a835604d",
+      "status": "downloaded_verified",
+      "elapsed_s": 247.78,
+      "hash_s": 3.24,
+      "avg_MBps": 21.35
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00040-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "6c128adea61ae6e58c50b309bc54928d0a7cdba773e629f49d0b640b3dd03236",
+      "status": "downloaded_verified",
+      "elapsed_s": 272.7,
+      "hash_s": 3.22,
+      "avg_MBps": 19.38
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00041-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "2a24c812e964e508d81a8fa9be3dbc89427bb15f6daaa53c1a18914319510400",
+      "status": "downloaded_verified",
+      "elapsed_s": 233.91,
+      "hash_s": 3.21,
+      "avg_MBps": 22.59
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "path": "model-00042-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "8730377abe5c9af3ec45cbe63b0be8277ad157dcc0ab633f2bdc453f1b264c5e",
+      "status": "downloaded_verified",
+      "elapsed_s": 224.51,
+      "hash_s": 3.24,
+      "avg_MBps": 23.53
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00047-of-00048.safetensors",
+      "size": 101535150936,
+      "sha256": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+      "status": "downloaded_verified",
+      "elapsed_s": 2739.03,
+      "hash_s": 76.05,
+      "avg_MBps": 37.07
+    },
+    {
+      "group": "deepseek_1214",
+      "path": "model-00048-of-00048.safetensors",
+      "size": 101537926640,
+      "sha256": "56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead",
+      "status": "downloaded_verified",
+      "elapsed_s": 3087.14,
+      "hash_s": 76.34,
+      "avg_MBps": 32.89
+    }
+  ]
+}

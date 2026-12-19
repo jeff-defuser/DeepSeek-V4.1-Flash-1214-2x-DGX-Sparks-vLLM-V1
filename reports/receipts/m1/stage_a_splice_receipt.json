@@ -1,0 +1,405 @@
+{
+  "tp_world": 2,
+  "align_bytes": 4096,
+  "elapsed_s": 209.99,
+  "rank_totals": {
+    "0": {
+      "num_shards": 47,
+      "num_tensors": 1934,
+      "total_file_bytes": 112388083712,
+      "total_file_gib": 104.6696
+    },
+    "1": {
+      "num_shards": 47,
+      "num_tensors": 1934,
+      "total_file_bytes": 112388083712,
+      "total_file_gib": 104.6696
+    }
+  },
+  "shards": [
+    {
+      "shard_idx": 1,
+      "output_file": "model-00001-of-00046.safetensors",
+      "num_tensors": 7,
+      "rank0_bytes": 74637312,
+      "rank1_bytes": 74637312
+    },
+    {
+      "shard_idx": 2,
+      "output_file": "model-00002-of-00046.safetensors",
+      "num_tensors": 4,
+      "rank0_bytes": 661954560,
+      "rank1_bytes": 661954560
+    },
+    {
+      "shard_idx": 3,
+      "output_file": "model-00003-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 4,
+      "output_file": "model-00004-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 5,
+      "output_file": "model-00005-of-00046.safetensors",
+      "num_tensors": 53,
+      "rank0_bytes": 2685181952,
+      "rank1_bytes": 2685181952
+    },
+    {
+      "shard_idx": 6,
+      "output_file": "model-00006-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 7,
+      "output_file": "model-00007-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 8,
+      "output_file": "model-00008-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 9,
+      "output_file": "model-00009-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 10,
+      "output_file": "model-00010-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 11,
+      "output_file": "model-00011-of-00046.safetensors",
+      "num_tensors": 53,
+      "rank0_bytes": 2685181952,
+      "rank1_bytes": 2685181952
+    },
+    {
+      "shard_idx": 12,
+      "output_file": "model-00012-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 13,
+      "output_file": "model-00013-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 14,
+      "output_file": "model-00014-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 15,
+      "output_file": "model-00015-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 16,
+      "output_file": "model-00016-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 17,
+      "output_file": "model-00017-of-00046.safetensors",
+      "num_tensors": 53,
+      "rank0_bytes": 2685181952,
+      "rank1_bytes": 2685181952
+    },
+    {
+      "shard_idx": 18,
+      "output_file": "model-00018-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 19,
+      "output_file": "model-00019-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 20,
+      "output_file": "model-00020-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 21,
+      "output_file": "model-00021-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 22,
+      "output_file": "model-00022-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 23,
+      "output_file": "model-00023-of-00046.safetensors",
+      "num_tensors": 53,
+      "rank0_bytes": 2679939072,
+      "rank1_bytes": 2679939072
+    },
+    {
+      "shard_idx": 24,
+      "output_file": "model-00024-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 25,
+      "output_file": "model-00025-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 26,
+      "output_file": "model-00026-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 27,
+      "output_file": "model-00027-of-00046.safetensors",
+      "num_tensors": 49,
+      "rank0_bytes": 2674556928,
+      "rank1_bytes": 2674556928
+    },
+    {
+      "shard_idx": 28,
+      "output_file": "model-00028-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 29,
+      "output_file": "model-00029-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 30,
+      "output_file": "model-00030-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 31,
+      "output_file": "model-00031-of-00046.safetensors",
+      "num_tensors": 49,
+      "rank0_bytes": 2674556928,
+      "rank1_bytes": 2674556928
+    },
+    {
+      "shard_idx": 32,
+      "output_file": "model-00032-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 33,
+      "output_file": "model-00033-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 34,
+      "output_file": "model-00034-of-00046.safetensors",
+      "num_tensors": 46,
+      "rank0_bytes": 2668978176,
+      "rank1_bytes": 2668978176
+    },
+    {
+      "shard_idx": 35,
+      "output_file": "model-00035-of-00046.safetensors",
+      "num_tensors": 41,
+      "rank0_bytes": 2661695488,
+      "rank1_bytes": 2661695488
+    },
+    {
+      "shard_idx": 36,
+      "output_file": "model-00036-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 37,
+      "output_file": "model-00037-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 38,
+      "output_file": "model-00038-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 39,
+      "output_file": "model-00039-of-00046.safetensors",
+      "num_tensors": 41,
+      "rank0_bytes": 2661695488,
+      "rank1_bytes": 2661695488
+    },
+    {
+      "shard_idx": 40,
+      "output_file": "model-00040-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 41,
+      "output_file": "model-00041-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 42,
+      "output_file": "model-00042-of-00046.safetensors",
+      "num_tensors": 38,
+      "rank0_bytes": 2656116736,
+      "rank1_bytes": 2656116736
+    },
+    {
+      "shard_idx": 43,
+      "output_file": "model-00043-of-00046.safetensors",
+      "num_tensors": 2,
+      "rank0_bytes": 661929984,
+      "rank1_bytes": 661929984
+    },
+    {
+      "shard_idx": 44,
+      "output_file": "model-00044-of-00046.safetensors",
+      "num_tensors": 33,
+      "rank0_bytes": 1372962816,
+      "rank1_bytes": 1372962816
+    },
+    {
+      "shard_idx": 45,
+      "output_file": "model-00045-of-00046.safetensors",
+      "num_tensors": 30,
+      "rank0_bytes": 1294229504,
+      "rank1_bytes": 1294229504
+    },
+    {
+      "shard_idx": 46,
+      "output_file": "model-00046-of-00046.safetensors",
+      "num_tensors": 34,
+      "rank0_bytes": 1426636800,
+      "rank1_bytes": 1426636800
+    }
+  ],
+  "verification": [
+    {
+      "shard_idx": 1,
+      "source_tensors_verified": 7,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 2,
+      "source_tensors_verified": 4,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 3,
+      "source_tensors_verified": 4646,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 4,
+      "source_tensors_verified": 4646,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 15,
+      "source_tensors_verified": 4646,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 22,
+      "source_tensors_verified": 4646,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 30,
+      "source_tensors_verified": 4646,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 42,
+      "source_tensors_verified": 4638,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 43,
+      "source_tensors_verified": 2,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 44,
+      "source_tensors_verified": 801,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 45,
+      "source_tensors_verified": 798,
+      "mismatches": 0
+    },
+    {
+      "shard_idx": 46,
+      "source_tensors_verified": 802,
+      "mismatches": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "v0.35.0": {
+    "image": "vllm/vllm-openai:v0.35.0",
+    "docker_inspect": "sha256:97851f0c9bd4d1601fd78f1d63d315ca538835b9853b8f6486219587caf24fa1|arm64|27992684600|2026-12-09T07:59:54.231645774Z",
+    "vllm_version": "0.35.0",
+    "torch_version": "2.14.0+cu132",
+    "flashinfer_version": "0.7.6.post1",
+    "triton_version": "3.8.0",
+    "cuda_default_ok": true,
+    "cuda_compat_ok": null,
+    "nvcc_sm121a_rc": 0,
+    "nvcc_version": [
+      "Build cuda_13.2.r13.2/compiler.37953736_0"
+    ],
+    "relevant_file_count": 294
+  },
+  "cu135-nightly-44d15cc4": {
+    "image": "vllm/vllm-openai:cu135-nightly-44d15cc43dd72c1ef9eca8e37ff08704897eb7b8",
+    "docker_inspect": "sha256:c43c8a938c07d717b72e9bbe07735ef37efd1615f6b8fc3520cb5aeb2133ecd0|arm64|28620859876|2026-12-14T07:26:58.222547179Z",
+    "vllm_version": "0.35.0rc1.dev928+g44d15cc43.d20261214",
+    "torch_version": "2.16.0.dev20261116+cu135",
+    "flashinfer_version": "0.7.6.post1",
+    "triton_version": "3.9.0",
+    "cuda_default_ok": true,
+    "cuda_compat_ok": null,
+    "nvcc_sm121a_rc": 0,
+    "nvcc_version": [
+      "Build cuda_13.5.r13.5/compiler.39514324_0"
+    ],
+    "relevant_file_count": 329
+  }
+}

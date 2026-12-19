@@ -1,0 +1,35 @@
+{
+  "upstream_1214_sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+  "per_expert_tp2_rank_bytes": {
+    "nvfp4_4p5b": 9953304,
+    "mul1_3p0b": 6673164,
+    "mul1_2p0b": 4461324
+  },
+  "organs_tp2_per_rank_gib": {
+    "vit_embed_lmhead": 1.3708,
+    "backbone_non_routed_40L": 3.541,
+    "vision_blocks_32L": 0.766,
+    "engram_resident_proj": 0.1468,
+    "dspark_mtp_non_expert": 0.3891,
+    "dspark_mtp_experts": 3.3618
+  },
+  "engram_nvme_tp2_per_rank_gib": 94.4166,
+  "stage_a": {
+    "routed_experts_tp2_gib": 95.4604,
+    "resident_weights_tp2_gib": 105.0359,
+    "rank0_total_disk_gib": 199.4524,
+    "expected_free_mem_avail_gib": 10.594
+  },
+  "stage_b": {
+    "tier_counts_per_layer": {
+      "nvfp4_hot": 48,
+      "mul1_3b_warm": 208,
+      "mul1_2b_cold": 128
+    },
+    "routed_experts_tp2_gib": 90.7788,
+    "resident_weights_tp2_gib": 100.3544,
+    "rank0_total_disk_gib": 194.7709,
+    "expected_free_mem_avail_gib": 15.276,
+    "ram_savings_vs_stage_a_gib": 4.6815
+  }
+}

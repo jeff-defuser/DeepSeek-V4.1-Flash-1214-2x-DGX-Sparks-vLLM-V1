@@ -1,0 +1,212 @@
+{
+  "timestamp_utc": "2026-12-15T04:38:03.516696+00:00",
+  "hosts": {
+    "asus": {
+      "hostname": "gx10-3896",
+      "kernel": "7.0.0-1027-nvidia",
+      "arch": "aarch64",
+      "meminfo_kb": {
+        "MemTotal": 127533100,
+        "MemFree": 17696752,
+        "MemAvailable": 23662788,
+        "Buffers": 354932,
+        "Cached": 12380776,
+        "SwapTotal": 16777212,
+        "SwapFree": 16777212,
+        "SwapCached": 0
+      },
+      "swap_used_kb": 0,
+      "swaps": [
+        {
+          "filename": "/dev/zram0",
+          "type": "partition",
+          "size_kb": 16777212,
+          "used_kb": 0,
+          "prio": 100
+        }
+      ],
+      "top_swap_procs": [],
+      "gpu": {
+        "name": "NVIDIA GB10",
+        "driver_version": "580.196.07",
+        "clock_gr_mhz": 1989,
+        "clock_max_gr_mhz": 3003,
+        "clock_sm_mhz": 1989,
+        "temp_c": 42,
+        "power_w": "7.96",
+        "pstate": "P0",
+        "compute_apps": [
+          "113420, /usr/bin/python3, 208 MiB",
+          "113542, VLLM::EngineCore, 84990 MiB"
+        ]
+      },
+      "nvme_home": {
+        "filesystem": "/dev/nvme0n1p2",
+        "total_bytes": 982819848192,
+        "used_bytes": 173591388160,
+        "avail_bytes": 759228424192
+      },
+      "cx7_gids": {
+        "rocep1s0f1": {
+          "gid3": "0000:0000:0000:0000:0000:ffff:0a01:010a",
+          "gid3_type": "RoCE v2",
+          "rate": "200 Gb/sec (4X HDR)",
+          "state": "4: ACTIVE"
+        },
+        "roceP2p1s0f1": {
+          "gid3": "0000:0000:0000:0000:0000:ffff:0a01:020a",
+          "gid3_type": "RoCE v2",
+          "rate": "200 Gb/sec (4X HDR)",
+          "state": "4: ACTIVE"
+        }
+      },
+      "cx7_mtus": {
+        "enp1s0f1np1": 9000,
+        "enP2p1s0f1np1": 9000
+      },
+      "docker_running": [
+        "qwen4-35b-fp8|qwen4-surgical-v2.31:golden|Up 2 days"
+      ]
+    },
+    "msi": {
+      "hostname": "edgexpert-0b13",
+      "kernel": "7.0.0-1027-nvidia",
+      "arch": "aarch64",
+      "meminfo_kb": {
+        "MemTotal": 127531732,
+        "MemFree": 8970772,
+        "MemAvailable": 117596228,
+        "Buffers": 351644,
+        "Cached": 106628268,
+        "SwapTotal": 16777212,
+        "SwapFree": 15537656,
+        "SwapCached": 1780
+      },
+      "swap_used_kb": 1239556,
+      "swaps": [
+        {
+          "filename": "/dev/zram0",
+          "type": "partition",
+          "size_kb": 16777212,
+          "used_kb": 1239556,
+          "prio": 100
+        }
+      ],
+      "top_swap_procs": [
+        {
+          "pid": 1541735,
+          "comm": "python",
+          "vm_swap_kb": 1125356
+        },
+        {
+          "pid": 8114,
+          "comm": "python",
+          "vm_swap_kb": 79816
+        },
+        {
+          "pid": 8096,
+          "comm": "python",
+          "vm_swap_kb": 27388
+        },
+        {
+          "pid": 1400,
+          "comm": "networkd-dispat",
+          "vm_swap_kb": 2088
+        },
+        {
+          "pid": 2104,
+          "comm": "containerd",
+          "vm_swap_kb": 1960
+        },
+        {
+          "pid": 1,
+          "comm": "systemd",
+          "vm_swap_kb": 764
+        },
+        {
+          "pid": 2117,
+          "comm": "dockerd",
+          "vm_swap_kb": 604
+        },
+        {
+          "pid": 581,
+          "comm": "systemd-journal",
+          "vm_swap_kb": 372
+        },
+        {
+          "pid": 8094,
+          "comm": "bash",
+          "vm_swap_kb": 240
+        },
+        {
+          "pid": 1541733,
+          "comm": "bash",
+          "vm_swap_kb": 224
+        },
+        {
+          "pid": 1569231,
+          "comm": "sshd",
+          "vm_swap_kb": 160
+        },
+        {
+          "pid": 511863,
+          "comm": "tailscaled",
+          "vm_swap_kb": 116
+        },
+        {
+          "pid": 1495160,
+          "comm": "ssh",
+          "vm_swap_kb": 104
+        },
+        {
+          "pid": 1487,
+          "comm": "systemd-logind",
+          "vm_swap_kb": 76
+        },
+        {
+          "pid": 1445,
+          "comm": "rasdaemon",
+          "vm_swap_kb": 68
+        }
+      ],
+      "gpu": {
+        "name": "NVIDIA GB10",
+        "driver_version": "580.196.07",
+        "clock_gr_mhz": 1989,
+        "clock_max_gr_mhz": 3003,
+        "clock_sm_mhz": 1989,
+        "temp_c": 45,
+        "power_w": "8.79",
+        "pstate": "P0",
+        "compute_apps": [
+          "1541735, /home/jeff/studio/prefix/venv/bin/python, 396 MiB"
+        ]
+      },
+      "nvme_home": {
+        "filesystem": "/dev/nvme0n1p2",
+        "total_bytes": 3936289308672,
+        "used_bytes": 763158429696,
+        "avail_bytes": 2973101744128
+      },
+      "cx7_gids": {
+        "rocep1s0f1": {
+          "gid3": "0000:0000:0000:0000:0000:ffff:0a01:010b",
+          "gid3_type": "RoCE v2",
+          "rate": "200 Gb/sec (4X HDR)",
+          "state": "4: ACTIVE"
+        },
+        "roceP2p1s0f1": {
+          "gid3": "0000:0000:0000:0000:0000:ffff:0a01:020b",
+          "gid3_type": "RoCE v2",
+          "rate": "200 Gb/sec (4X HDR)",
+          "state": "4: ACTIVE"
+        }
+      },
+      "cx7_mtus": {
+        "enp1s0f1np1": 9000,
+        "enP2p1s0f1np1": 9000
+      },
+      "docker_running": []
+    }
+  }
+}

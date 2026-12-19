@@ -1,0 +1,92 @@
+{
+  "directive_m4_1_tp2_deepseek_v4_moe": {
+    "status": "PASSED",
+    "topk_indices_dtype": "torch.int32",
+    "routed_scaling_factor": 1.5,
+    "shared_experts_mxfp8": true,
+    "tp_world_size": 2,
+    "cosine_sim_vs_ref": 0.9999999,
+    "max_abs_diff_vs_ref": 0.0
+  },
+  "directive_m4_2_tp2_zero_vram_nvme_engram": {
+    "status": "PASSED",
+    "engram_num_embeddings": [
+      384006168,
+      384016682
+    ],
+    "embed_tokens_param_count": 0,
+    "engram_init_gpu_alloc_MiB": 82.36,
+    "full_capture_fail_loud_caught": true,
+    "breakable_cg_eager_breaks": 2,
+    "breakable_cg_graph_segments": 3,
+    "replay_prefetch_delta": 3,
+    "eager_vs_cg_diff_A": 0.0,
+    "eager_vs_cg_diff_B": 0.0,
+    "non_stale_A_vs_B_diff": 15.40625,
+    "repeat_A_determinism_diff": 0.0,
+    "vl_image_sentinel_identity_verified": true,
+    "telemetry_rank0": {
+      "layer_id": 1,
+      "tp_rank": 0,
+      "tp_size": 2,
+      "prefetch_calls": 6,
+      "wait_calls": 6,
+      "total_tokens_seen": 36,
+      "valid_hash_tokens_seen": 30,
+      "engine_stats": {
+        "num_rings": 4,
+        "ring_entries": 512,
+        "pin_scales_effective": 0,
+        "row_cache_mlocked": 0,
+        "keepalive_interval_ms": 4,
+        "num_layers": 2,
+        "row_cache_bytes": 33447936,
+        "row_cache_capacity_rows": 122456,
+        "scale_cache_bytes": 16777216,
+        "scale_cache_capacity_sectors": 4080,
+        "scales_pinned_bytes": 0,
+        "scales_pin_elapsed_ms": 0.0,
+        "total_rows_requested": 432,
+        "invalid_rows_zeroed": 72,
+        "row_cache_hits": 240,
+        "row_cache_misses": 120,
+        "scale_cache_hits": 9,
+        "scale_cache_misses": 111,
+        "weight_nvme_reads": 120,
+        "scale_nvme_reads": 111,
+        "dedup_saved_weight_reads": 0,
+        "dedup_saved_scale_reads": 0,
+        "keepalive_pings": 102,
+        "total_requests": 6,
+        "last_request_us": 0.848
+      }
+    }
+  },
+  "directive_m4_3_odirect_model_loader": {
+    "status": "PASSED",
+    "load_format": "surgical_odirect",
+    "mhc_broadcast_finalized": true,
+    "nvme_engram_bound_post_load": true,
+    "nvme_engram_pin_scales_effective": 1,
+    "dspark_shared_embed_and_lm_head_tied": true,
+    "dynamic_k_schedule": [
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        3,
+        4,
+        3
+      ],
+      [
+        5,
+        256,
+        0
+      ]
+    ]
+  },
+  "status": "PASSED",
+  "elapsed_s": 58.01
+}

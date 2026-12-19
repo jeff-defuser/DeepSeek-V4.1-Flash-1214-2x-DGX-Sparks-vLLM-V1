@@ -1,0 +1,190 @@
+{
+  "latency": {
+    "r1": {
+      "4096": {
+        "bytes": 4096,
+        "iterations": 5000,
+        "t_min_us": 2.84,
+        "t_max_us": 50.11,
+        "t_typical_us": 2.93,
+        "t_avg_us": 2.94,
+        "t_stdev_us": 0.32,
+        "t_p99_us": 3.02,
+        "t_p999_us": 3.78
+      },
+      "32768": {
+        "bytes": 32768,
+        "iterations": 5000,
+        "t_min_us": 5.52,
+        "t_max_us": 7.77,
+        "t_typical_us": 6.06,
+        "t_avg_us": 6.08,
+        "t_stdev_us": 0.01,
+        "t_p99_us": 6.54,
+        "t_p999_us": 6.74
+      },
+      "16777216": {
+        "bytes": 16777216,
+        "iterations": 500,
+        "t_min_us": 1239.87,
+        "t_max_us": 1246.14,
+        "t_typical_us": 1243.22,
+        "t_avg_us": 1243.16,
+        "t_stdev_us": 0.78,
+        "t_p99_us": 1245.79,
+        "t_p999_us": 1246.14
+      }
+    },
+    "r2": {
+      "4096": {
+        "bytes": 4096,
+        "iterations": 5000,
+        "t_min_us": 2.83,
+        "t_max_us": 5.18,
+        "t_typical_us": 2.94,
+        "t_avg_us": 3.04,
+        "t_stdev_us": 0.04,
+        "t_p99_us": 3.46,
+        "t_p999_us": 4.18
+      },
+      "32768": {
+        "bytes": 32768,
+        "iterations": 5000,
+        "t_min_us": 5.54,
+        "t_max_us": 8.02,
+        "t_typical_us": 5.94,
+        "t_avg_us": 5.97,
+        "t_stdev_us": 0.02,
+        "t_p99_us": 6.49,
+        "t_p999_us": 6.89
+      },
+      "16777216": {
+        "bytes": 16777216,
+        "iterations": 500,
+        "t_min_us": 1240.21,
+        "t_max_us": 1247.86,
+        "t_typical_us": 1243.22,
+        "t_avg_us": 1243.2,
+        "t_stdev_us": 0.74,
+        "t_p99_us": 1245.5,
+        "t_p999_us": 1247.86
+      }
+    }
+  },
+  "bw_single": {
+    "r1": {
+      "4096": {
+        "bytes": 4096,
+        "iterations": 9944300,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 108.62,
+        "bw_avg_GBps": 13.578,
+        "msg_rate_mpps": 3.314759
+      },
+      "32768": {
+        "bytes": 32768,
+        "iterations": 1274499,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 111.37,
+        "bw_avg_GBps": 13.921,
+        "msg_rate_mpps": 0.424831
+      },
+      "16777216": {
+        "bytes": 16777216,
+        "iterations": 2500,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 111.85,
+        "bw_avg_GBps": 13.981,
+        "msg_rate_mpps": 0.000833
+      }
+    },
+    "r2": {
+      "4096": {
+        "bytes": 4096,
+        "iterations": 9945400,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 108.63,
+        "bw_avg_GBps": 13.579,
+        "msg_rate_mpps": 3.315148
+      },
+      "32768": {
+        "bytes": 32768,
+        "iterations": 1274502,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 111.37,
+        "bw_avg_GBps": 13.921,
+        "msg_rate_mpps": 0.42483
+      },
+      "16777216": {
+        "bytes": 16777216,
+        "iterations": 2500,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 111.85,
+        "bw_avg_GBps": 13.981,
+        "msg_rate_mpps": 0.000833
+      }
+    }
+  },
+  "bw_dual": {
+    "4096": {
+      "r1": {
+        "bytes": 4096,
+        "iterations": 11917000,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 97.62,
+        "bw_avg_GBps": 12.203,
+        "msg_rate_mpps": 2.979235
+      },
+      "r2": {
+        "bytes": 4096,
+        "iterations": 11922900,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 97.67,
+        "bw_avg_GBps": 12.209,
+        "msg_rate_mpps": 2.980734
+      },
+      "aggregate_gbps": 195.29,
+      "aggregate_GBps": 24.411
+    },
+    "32768": {
+      "r1": {
+        "bytes": 32768,
+        "iterations": 1495257,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 97.99,
+        "bw_avg_GBps": 12.249,
+        "msg_rate_mpps": 0.373812
+      },
+      "r2": {
+        "bytes": 32768,
+        "iterations": 1495253,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 97.99,
+        "bw_avg_GBps": 12.249,
+        "msg_rate_mpps": 0.373811
+      },
+      "aggregate_gbps": 195.98,
+      "aggregate_GBps": 24.497
+    },
+    "16777216": {
+      "r1": {
+        "bytes": 16777216,
+        "iterations": 2920,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 97.98,
+        "bw_avg_GBps": 12.248,
+        "msg_rate_mpps": 0.00073
+      },
+      "r2": {
+        "bytes": 16777216,
+        "iterations": 2924,
+        "bw_peak_gbps": 0.0,
+        "bw_avg_gbps": 98.11,
+        "bw_avg_GBps": 12.264,
+        "msg_rate_mpps": 0.000731
+      },
+      "aggregate_gbps": 196.09,
+      "aggregate_GBps": 24.511
+    }
+  }
+}

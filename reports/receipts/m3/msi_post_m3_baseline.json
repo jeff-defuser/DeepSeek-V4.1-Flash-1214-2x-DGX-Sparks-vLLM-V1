@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-15T10:28:34Z",
+  "host": "msi (edgexpert-0b13)",
+  "asus_touched": false,
+  "docker_image": "dsv41-surgical-v3:m3",
+  "docker_image_id": "527b1f9c9c08",
+  "mem_total_gib": 121.62,
+  "mem_available_gib": 116.92,
+  "swap_total_mib": 16384.0,
+  "swap_used_mib": 8.37,
+  "lingering_gpu_processes": []
+}

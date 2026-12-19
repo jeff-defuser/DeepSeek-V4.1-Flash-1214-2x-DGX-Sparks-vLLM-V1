@@ -1,0 +1,106 @@
+{
+  "schema_version": "surgical-v3-r1-kl-baseline-v1",
+  "stage": "Stage-A (Lossless 1214 Spine + DSpark MXFP4 + NVMe FP8 Engram + 3.0b MUL1 Experts)",
+  "model": "dsv41-surgical-v3",
+  "archive_path_on_msi": "/home/jeff/models/dsv41-eval/r1_stage_a_baseline.json.gz",
+  "archive_size_bytes": 122530,
+  "archive_gzip_sha256": "b9d9b2500400f0aed80dc9475355cad5141ec655b97f4d7afe8497db553adf0c",
+  "raw_json_sha256": "7c8785b058cff526f1b719cea26ecbf149c006f5020df7b40852256bab026824",
+  "top_logprobs": 20,
+  "num_prompts": 10,
+  "total_reference_positions": 941,
+  "needle_8k_recalled": true,
+  "needle_24k_recalled": true,
+  "per_prompt_summary": [
+    {
+      "id": "code_cuda_01",
+      "domain": "coding",
+      "prompt_tokens": 36,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.087916,
+      "response_sha256": "19f4933dde12564f6e2365cdb59186cd31e1d4b1a0f433999ad288a5c38b102a",
+      "response_preview": "# Warp-Level Reduction with `__shfl_xor_sync`\n\n```cpp\n__device__ __forceinline__ float warp_reduce_sum(float val) {\n    "
+    },
+    {
+      "id": "code_python_02",
+      "domain": "coding",
+      "prompt_tokens": 34,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.145342,
+      "response_sha256": "f0206ea38b0de2ff7397f73d1b3b50ca3a9cbcc5d3fed3556564662eef5259e8",
+      "response_preview": "# Merge Overlapping Half-Open Intervals\n\n```python\ndef merge_intervals(intervals):\n    \"\"\"\n    Merge overlapping half-op"
+    },
+    {
+      "id": "math_nt_03",
+      "domain": "math",
+      "prompt_tokens": 27,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.082016,
+      "response_sha256": "d1f105565dd7aa222a369be5075d7185329b750dd036c8212b1c12c679a7ddf9",
+      "response_preview": "# Proof: Infinitely Many Primes ≡ 3 (mod 4)\n\n**Theorem.** There are infinitely many primes $p$ with $p \\equiv 3 \\pmod{4}"
+    },
+    {
+      "id": "math_comb_04",
+      "domain": "math",
+      "prompt_tokens": 29,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.148582,
+      "response_sha256": "645bb5d0de3a78fcb0f504c54b62fc057500bc329c16b6550b7a7c83ba3c7f77",
+      "response_preview": "Alright, let's go step-by-step.\n\n---\n\nWe want the number of binary strings of length \\( n = 10 \\) with no two consecutiv"
+    },
+    {
+      "id": "prose_zh_05",
+      "domain": "chinese_prose",
+      "prompt_tokens": 39,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.149081,
+      "response_sha256": "83bcb89d7f8e736cc382d32421ab17a7413a2010791804542213ae633fdcd96e",
+      "response_preview": "在统一内存架构上，用 `O_DIRECT` 加载大模型权重之所以能避免页缓存挤占和 swap 抖动，核心在于它绕过了内核页缓存，把权重 I/O 直接落到用户态缓冲区，从而不占用可回收的内核缓存页，也不把匿名内存挤到 swap。\n\n具体可以从"
+    },
+    {
+      "id": "prose_en_06",
+      "domain": "english_prose",
+      "prompt_tokens": 38,
+      "completion_tokens": 128,
+      "mean_chosen_logprob": -0.223341,
+      "response_sha256": "6f7adb01cdd11d28a1b97c004b335411b777be743b36618778437bcf1c5b7adb",
+      "response_preview": "# 3-bit Trellis Quantization vs. 4-bit Block-Scaled FP for MoE Decode\n\n## 3-bit Trellis Quantization (e.g., QTIP-style)\n"
+    },
+    {
+      "id": "tool_json_07",
+      "domain": "tool_calling",
+      "prompt_tokens": 58,
+      "completion_tokens": 66,
+      "mean_chosen_logprob": -0.08242,
+      "response_sha256": "ecd9b07ff2a4c1f7911fc3ea3f06437820e6770b5cdf241f02119ec76acbfc15",
+      "response_preview": "{\"plan_id\":\"two-node-health-check\",\"steps\":[{\"host\":\"asus\",\"action\":\"check_health\",\"timeout_s\":30},{\"host\":\"msi\",\"action"
+    },
+    {
+      "id": "tool_sql_08",
+      "domain": "tool_calling",
+      "prompt_tokens": 46,
+      "completion_tokens": 43,
+      "mean_chosen_logprob": -0.023422,
+      "response_sha256": "da8a860072aaa2c7504d7d48e35d29c679eba92f403d032529608b88dcca73a9",
+      "response_preview": "{\"query\": \"SELECT query, total_exec_time, calls, mean_exec_time FROM pg_stat_statements ORDER BY mean_exec_time DESC LIM"
+    },
+    {
+      "id": "longctx_8k_09",
+      "domain": "long_context",
+      "prompt_tokens": 7869,
+      "completion_tokens": 31,
+      "mean_chosen_logprob": -0.020952,
+      "response_sha256": "caf407cddfa7ea25b6c372d8c11431d05ef3c0b42dbd7551cad1def11ffbfc12",
+      "response_preview": "The CRITICAL AUDIT CODE is **ORBITAL-COBALT-77419**, and it was verified by **sector 9**."
+    },
+    {
+      "id": "longctx_24k_10",
+      "domain": "long_context",
+      "prompt_tokens": 33061,
+      "completion_tokens": 33,
+      "mean_chosen_logprob": -0.03481,
+      "response_sha256": "81e3c09c87870fcacc33f7fed7d98a12874c330dedab3941ac48524711856c88",
+      "response_preview": "The archival beacon token is **HELIOS-QUARTZ-58203**, with timestamp **2026-12-15T08:15Z**."
+    }
+  ]
+}

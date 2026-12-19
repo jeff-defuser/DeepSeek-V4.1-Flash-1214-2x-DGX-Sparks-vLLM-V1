@@ -1,0 +1,474 @@
+{
+  "schema_version": "surgical-v3-stage-b-build-v1",
+  "elapsed_s": 2745.12,
+  "fetch_elapsed_s": 2744.56,
+  "hot_mxfp4_bytes_fetched": 24121221120,
+  "viterbi_state_bits": 10,
+  "nvfp4_cos_min_across_layers": 0.9999999999999998,
+  "nvfp4_max_spread_across_layers": 8,
+  "nvfp4_max_underflows_across_layers": 0,
+  "rank_totals": {
+    "0": {
+      "num_shards": 47,
+      "num_tensors": 2654,
+      "target_only_bytes": 100000673792,
+      "target_only_gib": 93.1329,
+      "dspark_only_bytes": 4093829120,
+      "dspark_only_gib": 3.8127,
+      "total_safetensors_bytes": 104094502912,
+      "total_safetensors_gib": 96.9456
+    },
+    "1": {
+      "num_shards": 47,
+      "num_tensors": 2654,
+      "target_only_bytes": 100000673792,
+      "target_only_gib": 93.1329,
+      "dspark_only_bytes": 4093829120,
+      "dspark_only_gib": 3.8127,
+      "total_safetensors_bytes": 104094502912,
+      "total_safetensors_gib": 96.9456
+    }
+  },
+  "layers_summary": [
+    {
+      "layer": 0,
+      "counts": {
+        "nvfp4_hot": 23,
+        "mul1_3b_warm": 256,
+        "mul1_2b_cold": 105
+      },
+      "rank0_bytes": 2512216064,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 33.01
+    },
+    {
+      "layer": 1,
+      "counts": {
+        "nvfp4_hot": 27,
+        "mul1_3b_warm": 242,
+        "mul1_2b_cold": 115
+      },
+      "rank0_bytes": 2503221248,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 35.13
+    },
+    {
+      "layer": 2,
+      "counts": {
+        "nvfp4_hot": 30,
+        "mul1_3b_warm": 227,
+        "mul1_2b_cold": 127
+      },
+      "rank0_bytes": 2502725632,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 38.13
+    },
+    {
+      "layer": 3,
+      "counts": {
+        "nvfp4_hot": 29,
+        "mul1_3b_warm": 215,
+        "mul1_2b_cold": 140
+      },
+      "rank0_bytes": 2454474752,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 40.76
+    },
+    {
+      "layer": 4,
+      "counts": {
+        "nvfp4_hot": 30,
+        "mul1_3b_warm": 216,
+        "mul1_2b_cold": 138
+      },
+      "rank0_bytes": 2462179328,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 40.51
+    },
+    {
+      "layer": 5,
+      "counts": {
+        "nvfp4_hot": 31,
+        "mul1_3b_warm": 214,
+        "mul1_2b_cold": 139
+      },
+      "rank0_bytes": 2463260672,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 40.59
+    },
+    {
+      "layer": 6,
+      "counts": {
+        "nvfp4_hot": 36,
+        "mul1_3b_warm": 185,
+        "mul1_2b_cold": 163
+      },
+      "rank0_bytes": 2426580992,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 48.66
+    },
+    {
+      "layer": 7,
+      "counts": {
+        "nvfp4_hot": 24,
+        "mul1_3b_warm": 207,
+        "mul1_2b_cold": 153
+      },
+      "rank0_bytes": 2409340928,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 45.64
+    },
+    {
+      "layer": 8,
+      "counts": {
+        "nvfp4_hot": 35,
+        "mul1_3b_warm": 195,
+        "mul1_2b_cold": 154
+      },
+      "rank0_bytes": 2459398144,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 46.3
+    },
+    {
+      "layer": 9,
+      "counts": {
+        "nvfp4_hot": 31,
+        "mul1_3b_warm": 189,
+        "mul1_2b_cold": 164
+      },
+      "rank0_bytes": 2407964672,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 49.09
+    },
+    {
+      "layer": 10,
+      "counts": {
+        "nvfp4_hot": 38,
+        "mul1_3b_warm": 192,
+        "mul1_2b_cold": 154
+      },
+      "rank0_bytes": 2453024768,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 49.3
+    },
+    {
+      "layer": 11,
+      "counts": {
+        "nvfp4_hot": 33,
+        "mul1_3b_warm": 207,
+        "mul1_2b_cold": 144
+      },
+      "rank0_bytes": 2458750976,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 47.28
+    },
+    {
+      "layer": 12,
+      "counts": {
+        "nvfp4_hot": 29,
+        "mul1_3b_warm": 226,
+        "mul1_2b_cold": 129
+      },
+      "rank0_bytes": 2478817280,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 41.82
+    },
+    {
+      "layer": 13,
+      "counts": {
+        "nvfp4_hot": 32,
+        "mul1_3b_warm": 243,
+        "mul1_2b_cold": 109
+      },
+      "rank0_bytes": 2532896768,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 36.7
+    },
+    {
+      "layer": 14,
+      "counts": {
+        "nvfp4_hot": 35,
+        "mul1_3b_warm": 201,
+        "mul1_2b_cold": 148
+      },
+      "rank0_bytes": 2472681472,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 47.83
+    },
+    {
+      "layer": 15,
+      "counts": {
+        "nvfp4_hot": 23,
+        "mul1_3b_warm": 255,
+        "mul1_2b_cold": 106
+      },
+      "rank0_bytes": 2510004224,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 35.69
+    },
+    {
+      "layer": 16,
+      "counts": {
+        "nvfp4_hot": 44,
+        "mul1_3b_warm": 197,
+        "mul1_2b_cold": 143
+      },
+      "rank0_bytes": 2497052672,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 45.81
+    },
+    {
+      "layer": 17,
+      "counts": {
+        "nvfp4_hot": 33,
+        "mul1_3b_warm": 211,
+        "mul1_2b_cold": 140
+      },
+      "rank0_bytes": 2467598336,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 43.26
+    },
+    {
+      "layer": 18,
+      "counts": {
+        "nvfp4_hot": 36,
+        "mul1_3b_warm": 219,
+        "mul1_2b_cold": 129
+      },
+      "rank0_bytes": 2501783552,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 40.39
+    },
+    {
+      "layer": 19,
+      "counts": {
+        "nvfp4_hot": 25,
+        "mul1_3b_warm": 269,
+        "mul1_2b_cold": 90
+      },
+      "rank0_bytes": 2551955456,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 31.8
+    },
+    {
+      "layer": 20,
+      "counts": {
+        "nvfp4_hot": 40,
+        "mul1_3b_warm": 196,
+        "mul1_2b_cold": 148
+      },
+      "rank0_bytes": 2483830784,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 46.24
+    },
+    {
+      "layer": 21,
+      "counts": {
+        "nvfp4_hot": 33,
+        "mul1_3b_warm": 206,
+        "mul1_2b_cold": 145
+      },
+      "rank0_bytes": 2456539136,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 45.14
+    },
+    {
+      "layer": 22,
+      "counts": {
+        "nvfp4_hot": 29,
+        "mul1_3b_warm": 207,
+        "mul1_2b_cold": 148
+      },
+      "rank0_bytes": 2436792320,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 46.35
+    },
+    {
+      "layer": 23,
+      "counts": {
+        "nvfp4_hot": 26,
+        "mul1_3b_warm": 234,
+        "mul1_2b_cold": 124
+      },
+      "rank0_bytes": 2480021504,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 40.26
+    },
+    {
+      "layer": 24,
+      "counts": {
+        "nvfp4_hot": 36,
+        "mul1_3b_warm": 195,
+        "mul1_2b_cold": 153
+      },
+      "rank0_bytes": 2454278144,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 48.69
+    },
+    {
+      "layer": 25,
+      "counts": {
+        "nvfp4_hot": 39,
+        "mul1_3b_warm": 181,
+        "mul1_2b_cold": 164
+      },
+      "rank0_bytes": 2434199552,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 49.62
+    },
+    {
+      "layer": 26,
+      "counts": {
+        "nvfp4_hot": 38,
+        "mul1_3b_warm": 183,
+        "mul1_2b_cold": 163
+      },
+      "rank0_bytes": 2433130496,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 49.87
+    },
+    {
+      "layer": 27,
+      "counts": {
+        "nvfp4_hot": 34,
+        "mul1_3b_warm": 210,
+        "mul1_2b_cold": 140
+      },
+      "rank0_bytes": 2470879232,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 43.6
+    },
+    {
+      "layer": 28,
+      "counts": {
+        "nvfp4_hot": 32,
+        "mul1_3b_warm": 191,
+        "mul1_2b_cold": 161
+      },
+      "rank0_bytes": 2423459840,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 50.22
+    },
+    {
+      "layer": 29,
+      "counts": {
+        "nvfp4_hot": 30,
+        "mul1_3b_warm": 193,
+        "mul1_2b_cold": 161
+      },
+      "rank0_bytes": 2411319296,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 50.0
+    },
+    {
+      "layer": 30,
+      "counts": {
+        "nvfp4_hot": 30,
+        "mul1_3b_warm": 208,
+        "mul1_2b_cold": 146
+      },
+      "rank0_bytes": 2444484608,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 47.03
+    },
+    {
+      "layer": 31,
+      "counts": {
+        "nvfp4_hot": 27,
+        "mul1_3b_warm": 204,
+        "mul1_2b_cold": 153
+      },
+      "rank0_bytes": 2419171328,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 48.57
+    },
+    {
+      "layer": 32,
+      "counts": {
+        "nvfp4_hot": 32,
+        "mul1_3b_warm": 190,
+        "mul1_2b_cold": 162
+      },
+      "rank0_bytes": 2408374272,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 51.37
+    },
+    {
+      "layer": 33,
+      "counts": {
+        "nvfp4_hot": 36,
+        "mul1_3b_warm": 194,
+        "mul1_2b_cold": 154
+      },
+      "rank0_bytes": 2433613824,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 48.37
+    },
+    {
+      "layer": 34,
+      "counts": {
+        "nvfp4_hot": 32,
+        "mul1_3b_warm": 202,
+        "mul1_2b_cold": 150
+      },
+      "rank0_bytes": 2429337600,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 46.26
+    },
+    {
+      "layer": 35,
+      "counts": {
+        "nvfp4_hot": 26,
+        "mul1_3b_warm": 215,
+        "mul1_2b_cold": 143
+      },
+      "rank0_bytes": 2425147392,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 46.14
+    },
+    {
+      "layer": 36,
+      "counts": {
+        "nvfp4_hot": 34,
+        "mul1_3b_warm": 210,
+        "mul1_2b_cold": 140
+      },
+      "rank0_bytes": 2463596544,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 42.22
+    },
+    {
+      "layer": 37,
+      "counts": {
+        "nvfp4_hot": 31,
+        "mul1_3b_warm": 213,
+        "mul1_2b_cold": 140
+      },
+      "rank0_bytes": 2448175104,
+      "nvfp4_cos_min": 0.9999999999999998,
+      "elapsed_s": 42.34
+    },
+    {
+      "layer": 38,
+      "counts": {
+        "nvfp4_hot": 37,
+        "mul1_3b_warm": 214,
+        "mul1_2b_cold": 133
+      },
+      "rank0_bytes": 2483343360,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 43.06
+    },
+    {
+      "layer": 39,
+      "counts": {
+        "nvfp4_hot": 37,
+        "mul1_3b_warm": 212,
+        "mul1_2b_cold": 135
+      },
+      "rank0_bytes": 2478919680,
+      "nvfp4_cos_min": 1.0,
+      "elapsed_s": 42.99
+    }
+  ]
+}

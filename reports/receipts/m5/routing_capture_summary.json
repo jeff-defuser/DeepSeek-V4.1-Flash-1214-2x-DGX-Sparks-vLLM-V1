@@ -1,0 +1,97 @@
+{
+  "base_url": "http://100.73.4.119:18401",
+  "model": "dsv41-surgical-v3",
+  "host_capture_dir": "/home/jeff/.cache/dsv41-surgical-v3-jit/routing_capture",
+  "total_elapsed_s": 577.9,
+  "domains": [
+    {
+      "domain": "coding",
+      "num_requests": 12,
+      "errors": 0,
+      "prompt_tokens": 5322,
+      "completion_tokens": 3072,
+      "total_tokens": 8394,
+      "elapsed_s": 91.78,
+      "dump_ack": {
+        "seq": "1797402350",
+        "action": "dump",
+        "domain": "coding",
+        "rank": 0,
+        "total_hits": 901920,
+        "total_mass": 225480.0009
+      }
+    },
+    {
+      "domain": "math",
+      "num_requests": 12,
+      "errors": 0,
+      "prompt_tokens": 476,
+      "completion_tokens": 3072,
+      "total_tokens": 3548,
+      "elapsed_s": 87.84,
+      "dump_ack": {
+        "seq": "1797402351",
+        "action": "dump",
+        "domain": "math",
+        "rank": 0,
+        "total_hits": 851040,
+        "total_mass": 212748.0008
+      }
+    },
+    {
+      "domain": "bilingual_prose",
+      "num_requests": 12,
+      "errors": 0,
+      "prompt_tokens": 2296,
+      "completion_tokens": 3072,
+      "total_tokens": 5368,
+      "elapsed_s": 93.18,
+      "dump_ack": {
+        "seq": "1797402352",
+        "action": "dump",
+        "domain": "bilingual_prose",
+        "rank": 0,
+        "total_hits": 1138680,
+        "total_mass": 284670.0011
+      }
+    },
+    {
+      "domain": "dsml_tools",
+      "num_requests": 12,
+      "errors": 0,
+      "prompt_tokens": 7253,
+      "completion_tokens": 2501,
+      "total_tokens": 9754,
+      "elapsed_s": 87.38,
+      "dump_ack": {
+        "seq": "1797402353",
+        "action": "dump",
+        "domain": "dsml_tools",
+        "rank": 0,
+        "total_hits": 1178280,
+        "total_mass": 294570.0012
+      }
+    },
+    {
+      "domain": "long_context",
+      "num_requests": 3,
+      "errors": 0,
+      "prompt_tokens": 71304,
+      "completion_tokens": 576,
+      "total_tokens": 71880,
+      "elapsed_s": 212.12,
+      "dump_ack": {
+        "seq": "1797402354",
+        "action": "dump",
+        "domain": "long_context",
+        "rank": 0,
+        "total_hits": 10861800,
+        "total_mass": 2715450.0103
+      }
+    }
+  ],
+  "total_prompt_tokens": 86651,
+  "total_completion_tokens": 12293,
+  "total_tokens": 98944,
+  "total_expert_hits": 14931720
+}

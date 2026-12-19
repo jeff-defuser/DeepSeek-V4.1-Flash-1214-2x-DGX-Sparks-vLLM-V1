@@ -1,0 +1,74 @@
+=== [1/3] Transition: idle -> dsv41 (DSV41-V3-Golden TP=2 :18401) ===
+[cluster-switch] Ensuring user systemd units are installed on asus and msi...
+[cluster-switch] Stopping qwen4-35b-fp8.service on asus...
+[cluster-switch] Resetting any previous dsv41-surgical-v3 units on asus + msi...
+[cluster-switch] Starting dsv41-surgical-v3-rank0.service (asus) & dsv41-surgical-v3-rank1.service (msi)...
+[cluster-switch] Waiting for DSV41-V3-Golden http://127.0.0.1:18401/health on asus (timeout 600s)...
+[cluster-switch]   ... 20s elapsed (HTTP=000000, unit=active)
+[cluster-switch] DSV41-V3-Golden READY (HTTP 200 OK on :18401 in 95s).
+[cluster-switch] Switch to dsv41 complete in 100s.
+==================================================================
+Cluster Mode : dsv41 (2x Spark TP=2 Golden on :18401)
+Units        : asus:dsv41-surgical-v3-rank0.service=active | msi:dsv41-surgical-v3-rank1.service=active | asus:qwen4-35b-fp8.service=failed
+Health HTTP  : DSV41 :18401=200 | Qwen4 :18301=000000
+==================================================================
+--- asus ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up About a minute
+RAM: MemAvailable=3.42 GiB | SwapUsed=79.6 MiB
+GPU: NVIDIA GB10, 43, 8.13 W, 1989 MHz
+--- msi ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up About a minute
+RAM: MemAvailable=4.42 GiB | SwapUsed=160.1 MiB
+GPU: NVIDIA GB10, 45, 8.80 W, 1989 MHz
+TRANSITION_1_IDLE_TO_DSV41_S=103
+
+=== [2/3] Transition: dsv41 -> qwen4 (Qwen4-V2.31 Solo :18301, msi idle) ===
+[cluster-switch] Stopping dsv41-surgical-v3 on asus + msi...
+[cluster-switch] Confirmed msi idle (0 running containers).
+[cluster-switch] Starting qwen4-35b-fp8.service on asus...
+[cluster-switch] Waiting for Qwen4-V2.31-Golden http://127.0.0.1:18301/health on asus (timeout 600s)...
+[cluster-switch]   ... 20s elapsed (HTTP=000000, unit=activating)
+[cluster-switch] Qwen4-V2.31-Golden READY (HTTP 200 OK on :18301 in 53s).
+[cluster-switch] Switch to qwen4 complete in 77s.
+==================================================================
+Cluster Mode : qwen4 (1x Spark V2.31 Golden on :18301)
+Units        : asus:dsv41-surgical-v3-rank0.service=inactive | msi:dsv41-surgical-v3-rank1.service=inactive | asus:qwen4-35b-fp8.service=activating
+Health HTTP  : DSV41 :18401=000000 | Qwen4 :18301=200
+==================================================================
+--- asus ---
+NAMES           IMAGE                         STATUS
+qwen4-35b-fp8   qwen4-surgical-v2.31:golden   Up 54 seconds
+RAM: MemAvailable=23.76 GiB | SwapUsed=75.9 MiB
+GPU: NVIDIA GB10, 49, 28.96 W, 1989 MHz
+--- msi ---
+NAMES     IMAGE     STATUS
+RAM: MemAvailable=117.58 GiB | SwapUsed=101.1 MiB
+GPU: NVIDIA GB10, 43, 5.58 W, 305 MHz
+TRANSITION_2_DSV41_TO_QWEN4_S=79
+
+=== [3/3] Transition: qwen4 -> dsv41 (DSV41-V3-Golden TP=2 :18401) ===
+[cluster-switch] Ensuring user systemd units are installed on asus and msi...
+[cluster-switch] Stopping qwen4-35b-fp8.service on asus...
+[cluster-switch] Resetting any previous dsv41-surgical-v3 units on asus + msi...
+[cluster-switch] Starting dsv41-surgical-v3-rank0.service (asus) & dsv41-surgical-v3-rank1.service (msi)...
+[cluster-switch] Waiting for DSV41-V3-Golden http://127.0.0.1:18401/health on asus (timeout 600s)...
+[cluster-switch] DSV41-V3-Golden READY (HTTP 200 OK on :18401 in 90s).
+[cluster-switch] Switch to dsv41 complete in 100s.
+==================================================================
+Cluster Mode : dsv41 (2x Spark TP=2 Golden on :18401)
+Units        : asus:dsv41-surgical-v3-rank0.service=active | msi:dsv41-surgical-v3-rank1.service=active | asus:qwen4-35b-fp8.service=failed
+Health HTTP  : DSV41 :18401=200 | Qwen4 :18301=000000
+==================================================================
+--- asus ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up About a minute
+RAM: MemAvailable=3.37 GiB | SwapUsed=75.5 MiB
+GPU: NVIDIA GB10, 45, 8.27 W, 1989 MHz
+--- msi ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up About a minute
+RAM: MemAvailable=4.33 GiB | SwapUsed=81.6 MiB
+GPU: NVIDIA GB10, 46, 8.86 W, 1989 MHz
+TRANSITION_3_QWEN4_TO_DSV41_S=102

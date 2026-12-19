@@ -1,0 +1,599 @@
+{
+  "deepseek_1214_sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+  "diffbot_exl3_3bpw_sha": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+  "file_count": 59,
+  "total_bytes": 426083584294,
+  "total_gib": 396.8213,
+  "files": [
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "LICENSE",
+      "size": 1084,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "config.json",
+      "size": 3311,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "encoding/README.md",
+      "size": 12901,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "encoding/encoding.py",
+      "size": 43858,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "encoding/test_encoding.py",
+      "size": 24139,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model.safetensors.index.json",
+      "size": 7470294,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "tokenizer.json",
+      "size": 6367257,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "tokenizer_config.json",
+      "size": 801,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "LICENSE",
+      "size": 1084,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "config.json",
+      "size": 4667,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model.safetensors.index.json",
+      "size": 14587770,
+      "sha256": null,
+      "is_lfs": false,
+      "priority": 0
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00001-of-00048.safetensors",
+      "size": 148030088,
+      "sha256": "17a6baca72a616b1de7f0764b0a28795d8478f4e87542b98a3255916963afab5",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00002-of-00048.safetensors",
+      "size": 1323858272,
+      "sha256": "c388fc7b24d9ebb91ce7867ddb3209aa3f198313b0db24f9f393ede6f1b9ada6",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00043-of-00048.safetensors",
+      "size": 1323837624,
+      "sha256": "e9de22078362651dfacdf0ecebff2699c33653983446eef678b522227479dedc",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00044-of-00048.safetensors",
+      "size": 2652728736,
+      "sha256": "bcd15715bae3ddf00fd24d85e3291785a61de8bedaf987edc0ee44c7ca70baf1",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00045-of-00048.safetensors",
+      "size": 2573998176,
+      "sha256": "03776448a589f3c54040c13992d6861c9a97863c06f9e3e1e6594bc789b51d6e",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00046-of-00048.safetensors",
+      "size": 2706402896,
+      "sha256": "2e165d944b2cbec1792e8187f938c2e14fdb4e8e38c6361b989050702e1914d1",
+      "is_lfs": true,
+      "priority": 1
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00003-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "a48ed4b2e34b4552bc977744e516fed870fa1f676c2ad7ee5731c33cada0b591",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00004-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "f402d30a1a18137e3b15cb7ef11b66e897e9b228b76ab9ba9a3fde40fc1c76da",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00005-of-00048.safetensors",
+      "size": 5325614304,
+      "sha256": "4fbf2bc5c61e0817c3cf569614668703468967f747f87f36bdc0680ac4638222",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00006-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "ce26c3985dded29c6a0aebd2508d92cb7cccab975255206b1cf0b604816ce1a7",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00007-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "7aab35ccac31c3e7dd2eb6e22186dc115abf5e9fa4d99e0520fe78539ae954f4",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00008-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "86bb6395c763cfe8ff7be66f6f13f143d22d33ef6b49f4628984c8d29fed551e",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00009-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "3c85c90f9270d45890de21b5a0bd77025bbf2b897db4efcd486827920d742868",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00010-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "fbef96ce4c27ba3e724cbd9ee505a5618c7bd77c4e627e56b65f681483454f3d",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00011-of-00048.safetensors",
+      "size": 5325614304,
+      "sha256": "aee5472e071337cb68a08b1689d6c2da4bb8b39f637c3fd0939ff9aac50a642b",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00012-of-00048.safetensors",
+      "size": 5309419624,
+      "sha256": "9f038fc6f76e3720b54b08c234f582edb9201fd6b5bdc93bdad69516e383db1b",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00013-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "8ed7fd77fa6db823e7ca1c700bdc63eeba5975ba5f5f92124f668122bc2f20b6",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00014-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "e5cb8dcd74c31db2f7e5bd176f7f21c8f840c80eb5a87cb3a9743362a61bf9ae",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00015-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "d0e5c8ea4e4fda76d17a2d827b8757fc2647199119b8b875a371c14fa68f7f38",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00016-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "760d3306592bdcad3c83fad4b6e8f73e6f8da4f90b7e075019eca6936403e9eb",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00017-of-00048.safetensors",
+      "size": 5325618960,
+      "sha256": "cf5b233320119369f2e9016c5cb573d9b8a665cf9fa4c479ba95ea549fa1da6b",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00018-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "d01a3b97c8ea87b79edf69e1b4f183a09df20657459ac48fed0c62e3051f80cd",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00019-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "18aca39493b1a11b9ff0d63447c4b89a68437a23b9c3322b97e53d24c58fdb07",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00020-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "409eb4406b320b404781ec00122201c3dc003e0a754aa863af02c85094de0ed0",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00021-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "a1a1e41523d0fd1f6a56653f9ed1028799223ed0315013a378bdb844063737d4",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00022-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "f540d14143f2e5d03317f563b98d8dfedcea439a1dc19ab23632f9c5b4de0740",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00023-of-00048.safetensors",
+      "size": 5320375952,
+      "sha256": "85f0aa168003c3b8266869fcaeb3e02de6f53dfbcf3cb81836162f00fab60dd6",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00024-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "ede46d5f40bc9593db003ef8be1706c5c40ee3fe8ad3f9766dd920e5f5a8e0d8",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00025-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "bd8f6a53c36317a5b63cd6919dbd87d782978f64ea2d66da2ddd415b73e467da",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00026-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "e8a9aa16b27df25a5d56c1af470fa29b34ce399dfcf316f9be7ee89bde396742",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00027-of-00048.safetensors",
+      "size": 5315000288,
+      "sha256": "aa4baa85612b12e12380405373c82137adc11178109f1c5a96f10cfbec8aebc0",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00028-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "36932e54b575fdf16c5e3bda258c1f44a1392dac9d2d9cfe35eabf4df5f9fed0",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00029-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "5bae374e259abe74bb15d95043807d570b80a821d5f12b08af8420d5ba4cff6e",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00030-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "95b37d49ec7b7ed6db0f79022921babde6062ee9423f65bf3558a00a78cb6dcb",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00031-of-00048.safetensors",
+      "size": 5315000288,
+      "sha256": "a899e7ed66a96c2993a798d94ffaa9e96c0911d8212fc68a0a8a2d2c78d8065e",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00032-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "07b2141e6a5f8d579416e0e81ba73151a882c3d0e5703abbd5f0532845ab9ab6",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00033-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "5aa452b7a44912dc087bcb14ad397fe7956d38bf04868d9f91bb658ca7265ec9",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00034-of-00048.safetensors",
+      "size": 5309424264,
+      "sha256": "7c863e15a58fcd966d7f981738fbf02bd1159af3386f5ccfd2954f4af9e16c2a",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00035-of-00048.safetensors",
+      "size": 5289296568,
+      "sha256": "b43d0cd07606d28e6cbb1e99bce2e239ef1568a8097a7a81b1ef3017a837d805",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00036-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "d928441519e6a21a72ee3939235865bcb9bfd93b30f7cd146309916dd2c60f42",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00037-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "c58d8252a80cd04bd0f9dddb8827729132af238e83e46aa4a2676b9184c850cd",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00038-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "3d52d92358002d7ac1cd3457364ad5555d8e5916aa2b4f82cb85c2bcfeab611c",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00039-of-00048.safetensors",
+      "size": 5289296568,
+      "sha256": "cb2d5677647eada439e25979d825b5b3ed1e2d3096de5dab8cf645c2a835604d",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00040-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "6c128adea61ae6e58c50b309bc54928d0a7cdba773e629f49d0b640b3dd03236",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00041-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "2a24c812e964e508d81a8fa9be3dbc89427bb15f6daaa53c1a18914319510400",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "diffbot_exl3_3bpw",
+      "repo_id": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+      "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+      "path": "model-00042-of-00048.safetensors",
+      "size": 5283720464,
+      "sha256": "8730377abe5c9af3ec45cbe63b0be8277ad157dcc0ab633f2bdc453f1b264c5e",
+      "is_lfs": true,
+      "priority": 2
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00047-of-00048.safetensors",
+      "size": 101535150936,
+      "sha256": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+      "is_lfs": true,
+      "priority": 3
+    },
+    {
+      "group": "deepseek_1214",
+      "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+      "path": "model-00048-of-00048.safetensors",
+      "size": 101537926640,
+      "sha256": "56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead",
+      "is_lfs": true,
+      "priority": 3
+    }
+  ]
+}

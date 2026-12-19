@@ -1,0 +1,743 @@
+{
+  "source_image": "vllm/vllm-openai:cu135-nightly-44d15cc43dd72c1ef9eca8e37ff08704897eb7b8",
+  "source_arm64_digest": "sha256:7297a19ec42555203313b643e3ca858cc79fd907c3677847620a018a310c9691",
+  "tp_world_size": 2,
+  "engram_tp2": {
+    "1": {
+      "layer_id": 1,
+      "total_rows": 384006168,
+      "n_hash_cols": 24,
+      "head_dim": 256,
+      "scale_block_size": 32,
+      "scale_dim": 8,
+      "head_sizes": [
+        16000057,
+        16000079,
+        16000081,
+        16000097,
+        16000121,
+        16000129,
+        16000133,
+        16000183,
+        16000189,
+        16000207,
+        16000211,
+        16000253,
+        16000277,
+        16000289,
+        16000307,
+        16000321,
+        16000339,
+        16000381,
+        16000393,
+        16000399,
+        16000403,
+        16000409,
+        16000447,
+        16000463
+      ],
+      "offsets": [
+        0,
+        16000057,
+        32000136,
+        48000217,
+        64000314,
+        80000435,
+        96000564,
+        112000697,
+        128000880,
+        144001069,
+        160001276,
+        176001487,
+        192001740,
+        208002017,
+        224002306,
+        240002613,
+        256002934,
+        272003273,
+        288003654,
+        304004047,
+        320004446,
+        336004849,
+        352005258,
+        368005705
+      ],
+      "tp2_ranks": {
+        "0": {
+          "head_start": 0,
+          "head_end": 12,
+          "vocab_start_idx": 0,
+          "vocab_end_idx": 192001740,
+          "part_num_embeddings": 192001740
+        },
+        "1": {
+          "head_start": 12,
+          "head_end": 24,
+          "vocab_start_idx": 192001740,
+          "vocab_end_idx": 384006168,
+          "part_num_embeddings": 192004428
+        }
+      }
+    },
+    "14": {
+      "layer_id": 14,
+      "total_rows": 384016682,
+      "n_hash_cols": 24,
+      "head_dim": 256,
+      "scale_block_size": 32,
+      "scale_dim": 8,
+      "head_sizes": [
+        16000477,
+        16000487,
+        16000499,
+        16000507,
+        16000511,
+        16000573,
+        16000609,
+        16000627,
+        16000667,
+        16000669,
+        16000693,
+        16000697,
+        16000711,
+        16000729,
+        16000759,
+        16000769,
+        16000781,
+        16000799,
+        16000813,
+        16000819,
+        16000841,
+        16000877,
+        16000879,
+        16000889
+      ],
+      "offsets": [
+        0,
+        16000477,
+        32000964,
+        48001463,
+        64001970,
+        80002481,
+        96003054,
+        112003663,
+        128004290,
+        144004957,
+        160005626,
+        176006319,
+        192007016,
+        208007727,
+        224008456,
+        240009215,
+        256009984,
+        272010765,
+        288011564,
+        304012377,
+        320013196,
+        336014037,
+        352014914,
+        368015793
+      ],
+      "tp2_ranks": {
+        "0": {
+          "head_start": 0,
+          "head_end": 12,
+          "vocab_start_idx": 0,
+          "vocab_end_idx": 192007016,
+          "part_num_embeddings": 192007016
+        },
+        "1": {
+          "head_start": 12,
+          "head_end": 24,
+          "vocab_start_idx": 192007016,
+          "vocab_end_idx": 384016682,
+          "part_num_embeddings": 192009666
+        }
+      }
+    }
+  },
+  "tensor_partition_rules": {
+    "embed.weight": {
+      "mode": "split_dim0",
+      "full": [
+        129280,
+        5120
+      ],
+      "rank": [
+        64640,
+        5120
+      ],
+      "vllm_class": "VocabParallelEmbedding"
+    },
+    "head.weight": {
+      "mode": "split_dim0",
+      "full": [
+        129280,
+        5120
+      ],
+      "rank": [
+        64640,
+        5120
+      ],
+      "vllm_class": "ParallelLMHead"
+    },
+    "norm.weight": {
+      "mode": "replicated",
+      "full": [
+        5120
+      ],
+      "rank": [
+        5120
+      ]
+    },
+    "aligner.w1.weight": {
+      "mode": "split_dim0",
+      "full": [
+        5120,
+        9216
+      ],
+      "rank": [
+        2560,
+        9216
+      ],
+      "vllm_class": "ColumnParallelLinear"
+    },
+    "aligner.w1.bias": {
+      "mode": "split_dim0",
+      "full": [
+        5120
+      ],
+      "rank": [
+        2560
+      ],
+      "vllm_class": "ColumnParallelLinear"
+    },
+    "aligner.w2.weight": {
+      "mode": "split_dim1",
+      "full": [
+        5120,
+        5120
+      ],
+      "rank": [
+        5120,
+        2560
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "aligner.w2.bias": {
+      "mode": "replicated",
+      "full": [
+        5120
+      ],
+      "rank": [
+        5120
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "vision.blocks.*.attn.wqkv.weight": {
+      "mode": "split_qkv_dim0",
+      "full": [
+        3072,
+        1024
+      ],
+      "rank": [
+        1536,
+        1024
+      ],
+      "vllm_class": "QKVParallelLinear"
+    },
+    "vision.blocks.*.attn.wqkv.bias": {
+      "mode": "split_qkv_dim0",
+      "full": [
+        3072
+      ],
+      "rank": [
+        1536
+      ],
+      "vllm_class": "QKVParallelLinear"
+    },
+    "vision.blocks.*.attn.wo.weight": {
+      "mode": "split_dim1",
+      "full": [
+        1024,
+        1024
+      ],
+      "rank": [
+        1024,
+        512
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "vision.blocks.*.attn.wo.bias": {
+      "mode": "replicated",
+      "full": [
+        1024
+      ],
+      "rank": [
+        1024
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "vision.blocks.*.mlp.w1.weight": {
+      "mode": "split_merged2_dim0",
+      "full": [
+        5632,
+        1024
+      ],
+      "rank": [
+        2816,
+        1024
+      ],
+      "vllm_class": "MergedColumnParallelLinear"
+    },
+    "vision.blocks.*.mlp.w2.weight": {
+      "mode": "split_dim1",
+      "full": [
+        1024,
+        2816
+      ],
+      "rank": [
+        1024,
+        1408
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "*.attn.attn_sink": {
+      "mode": "split_dim0",
+      "full": [
+        64
+      ],
+      "rank": [
+        32
+      ],
+      "vllm_class": "make_attention_sink"
+    },
+    "*.attn.wq_a.weight": {
+      "mode": "replicated",
+      "full": [
+        1280,
+        5120
+      ],
+      "rank": [
+        1280,
+        5120
+      ],
+      "vllm_class": "MergedColumnParallelLinear(disable_tp=True)"
+    },
+    "*.attn.wq_a.scale": {
+      "mode": "replicated",
+      "full": [
+        40,
+        160
+      ],
+      "rank": [
+        40,
+        160
+      ]
+    },
+    "*.attn.wkv.weight": {
+      "mode": "replicated",
+      "full": [
+        512,
+        5120
+      ],
+      "rank": [
+        512,
+        5120
+      ],
+      "vllm_class": "MergedColumnParallelLinear(disable_tp=True)"
+    },
+    "*.attn.wkv.scale": {
+      "mode": "replicated",
+      "full": [
+        16,
+        160
+      ],
+      "rank": [
+        16,
+        160
+      ]
+    },
+    "*.attn.wq_b.weight": {
+      "mode": "split_dim0",
+      "full": [
+        32768,
+        1280
+      ],
+      "rank": [
+        16384,
+        1280
+      ],
+      "vllm_class": "ColumnParallelLinear"
+    },
+    "*.attn.wq_b.scale": {
+      "mode": "split_dim0",
+      "full": [
+        1024,
+        40
+      ],
+      "rank": [
+        512,
+        40
+      ]
+    },
+    "*.attn.wo_a.weight": {
+      "mode": "split_dim0",
+      "full": [
+        8192,
+        4096
+      ],
+      "rank": [
+        4096,
+        4096
+      ],
+      "vllm_class": "DeepseekV4GroupedWoA"
+    },
+    "*.attn.wo_a.scale": {
+      "mode": "split_dim0",
+      "full": [
+        256,
+        128
+      ],
+      "rank": [
+        128,
+        128
+      ]
+    },
+    "*.attn.wo_b.weight": {
+      "mode": "split_dim1",
+      "full": [
+        5120,
+        8192
+      ],
+      "rank": [
+        5120,
+        4096
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "*.attn.wo_b.scale": {
+      "mode": "split_dim1",
+      "full": [
+        160,
+        256
+      ],
+      "rank": [
+        160,
+        128
+      ]
+    },
+    "*.attn.indexer.*": {
+      "mode": "replicated",
+      "vllm_class": "ReplicatedLinear"
+    },
+    "*.attn.compressor.*": {
+      "mode": "replicated",
+      "vllm_class": "MergedColumnParallelLinear(disable_tp=True)"
+    },
+    "*.engram.wkv.weight": {
+      "mode": "split_dim0",
+      "full": [
+        25600,
+        6144
+      ],
+      "rank": [
+        12800,
+        6144
+      ],
+      "vllm_class": "ColumnParallelLinear"
+    },
+    "*.engram.wkv.scale": {
+      "mode": "split_dim0",
+      "full": [
+        800,
+        192
+      ],
+      "rank": [
+        400,
+        192
+      ]
+    },
+    "*.engram.q_weight": {
+      "mode": "replicated",
+      "full": [
+        4,
+        5120
+      ],
+      "rank": [
+        4,
+        5120
+      ]
+    },
+    "*.engram.k_weight": {
+      "mode": "replicated",
+      "full": [
+        4,
+        5120
+      ],
+      "rank": [
+        4,
+        5120
+      ]
+    },
+    "*.ffn.shared_experts.w1.weight": {
+      "mode": "split_dim0",
+      "full": [
+        2304,
+        5120
+      ],
+      "rank": [
+        1152,
+        5120
+      ],
+      "vllm_class": "MergedColumnParallelLinear(shard=0)"
+    },
+    "*.ffn.shared_experts.w1.scale": {
+      "mode": "split_dim0",
+      "full": [
+        72,
+        160
+      ],
+      "rank": [
+        36,
+        160
+      ]
+    },
+    "*.ffn.shared_experts.w3.weight": {
+      "mode": "split_dim0",
+      "full": [
+        2304,
+        5120
+      ],
+      "rank": [
+        1152,
+        5120
+      ],
+      "vllm_class": "MergedColumnParallelLinear(shard=1)"
+    },
+    "*.ffn.shared_experts.w3.scale": {
+      "mode": "split_dim0",
+      "full": [
+        72,
+        160
+      ],
+      "rank": [
+        36,
+        160
+      ]
+    },
+    "*.ffn.shared_experts.w2.weight": {
+      "mode": "split_dim1",
+      "full": [
+        5120,
+        2304
+      ],
+      "rank": [
+        5120,
+        1152
+      ],
+      "vllm_class": "RowParallelLinear"
+    },
+    "*.ffn.shared_experts.w2.scale": {
+      "mode": "split_dim1",
+      "full": [
+        160,
+        72
+      ],
+      "rank": [
+        160,
+        36
+      ]
+    },
+    "layers.*.ffn.experts.w1.trellis": {
+      "mode": "stack384_split_dim1",
+      "full_per_exp": [
+        320,
+        144,
+        48
+      ],
+      "rank_stacked": [
+        384,
+        320,
+        72,
+        48
+      ]
+    },
+    "layers.*.ffn.experts.w1.svh": {
+      "mode": "stack384_split_dim0",
+      "full_per_exp": [
+        2304
+      ],
+      "rank_stacked": [
+        384,
+        1152
+      ]
+    },
+    "layers.*.ffn.experts.w1.suh": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [
+        5120
+      ],
+      "rank_stacked": [
+        384,
+        5120
+      ]
+    },
+    "layers.*.ffn.experts.w1.mul1": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [],
+      "rank_stacked": [
+        384
+      ]
+    },
+    "layers.*.ffn.experts.w3.trellis": {
+      "mode": "stack384_split_dim1",
+      "full_per_exp": [
+        320,
+        144,
+        48
+      ],
+      "rank_stacked": [
+        384,
+        320,
+        72,
+        48
+      ]
+    },
+    "layers.*.ffn.experts.w3.svh": {
+      "mode": "stack384_split_dim0",
+      "full_per_exp": [
+        2304
+      ],
+      "rank_stacked": [
+        384,
+        1152
+      ]
+    },
+    "layers.*.ffn.experts.w3.suh": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [
+        5120
+      ],
+      "rank_stacked": [
+        384,
+        5120
+      ]
+    },
+    "layers.*.ffn.experts.w3.mul1": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [],
+      "rank_stacked": [
+        384
+      ]
+    },
+    "layers.*.ffn.experts.w2.trellis": {
+      "mode": "stack384_split_dim0",
+      "full_per_exp": [
+        144,
+        320,
+        48
+      ],
+      "rank_stacked": [
+        384,
+        72,
+        320,
+        48
+      ]
+    },
+    "layers.*.ffn.experts.w2.suh": {
+      "mode": "stack384_split_dim0",
+      "full_per_exp": [
+        2304
+      ],
+      "rank_stacked": [
+        384,
+        1152
+      ]
+    },
+    "layers.*.ffn.experts.w2.svh": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [
+        5120
+      ],
+      "rank_stacked": [
+        384,
+        5120
+      ]
+    },
+    "layers.*.ffn.experts.w2.mul1": {
+      "mode": "stack384_replicated",
+      "full_per_exp": [],
+      "rank_stacked": [
+        384
+      ]
+    },
+    "mtp.*.ffn.experts.w13_weight": {
+      "mode": "stack128_cat_w1_w3_split_dim0",
+      "full_per_exp": [
+        2304,
+        2560
+      ],
+      "rank_stacked": [
+        128,
+        2304,
+        2560
+      ]
+    },
+    "mtp.*.ffn.experts.w13_weight_scale": {
+      "mode": "stack128_cat_w1_w3_split_dim0_u8",
+      "full_per_exp": [
+        2304,
+        160
+      ],
+      "rank_stacked": [
+        128,
+        2304,
+        160
+      ]
+    },
+    "mtp.*.ffn.experts.w2_weight": {
+      "mode": "stack128_split_dim1",
+      "full_per_exp": [
+        5120,
+        1152
+      ],
+      "rank_stacked": [
+        128,
+        5120,
+        576
+      ]
+    },
+    "mtp.*.ffn.experts.w2_weight_scale": {
+      "mode": "stack128_split_dim1_u8",
+      "full_per_exp": [
+        5120,
+        72
+      ],
+      "rank_stacked": [
+        128,
+        5120,
+        36
+      ]
+    },
+    "mtp.*.markov_head.*": {
+      "mode": "replicated",
+      "full": [
+        129280,
+        256
+      ],
+      "rank": [
+        129280,
+        256
+      ],
+      "vllm_class": "DSparkMarkovHead(disable_tp=True)"
+    },
+    "mtp.*.main_proj.*": {
+      "mode": "replicated",
+      "vllm_class": "ReplicatedLinear"
+    },
+    "mtp.*.confidence_head.*": {
+      "mode": "replicated"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "multiturn": {
+    "turn1": "STORED",
+    "turn2": "SURGICAL-V3-DSV41-9942",
+    "key_recalled": true
+  },
+  "reasoning_effort": {
+    "high_ok": true,
+    "high_has_reasoning": true,
+    "high_content_preview": "391",
+    "medium_probe_status": "http_400_rust_frontend_strict",
+    "medium_ok": false
+  },
+  "parallel_dsml_tool_calls": {
+    "num_calls": 2,
+    "names": [
+      "get_node_metrics",
+      "check_nvme_health"
+    ],
+    "all_valid_json": true
+  },
+  "literal_xml_no_misfire": {
+    "tool_calls_count": 0,
+    "echoed_literal": true,
+    "passed": true
+  },
+  "vl_vision_sanity": {
+    "response": "The top half is red, the bottom half is blue, and the center square is white.",
+    "mentions_red_blue_white": true,
+    "prompt_tokens": 208
+  },
+  "greedy_3of3_determinism": {
+    "hashes": [
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18"
+    ],
+    "exact_match_3of3": true
+  }
+}

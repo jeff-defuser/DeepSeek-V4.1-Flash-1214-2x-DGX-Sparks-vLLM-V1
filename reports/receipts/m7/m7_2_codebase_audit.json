@@ -1,0 +1,21 @@
+{
+  "files_scanned_count": 42,
+  "files_scanned_by_ext": {
+    ".cu": 4,
+    ".cuh": 1,
+    ".c": 1,
+    ".py": 31,
+    ".sh": 3,
+    "NOTICE": 1,
+    "Dockerfile": 1
+  },
+  "m7_1_poteto_diet": {
+    "cx7_unwired_from_site_hooks": true,
+    "launch_tp2_no_rejected_vars": true,
+    "launch_tp2_golden_defaults": true
+  },
+  "hardcoded_kernel_caps": [],
+  "broad_except_in_runtime_organs": [],
+  "agpl_code_violations": [],
+  "all_static_gates_passed": true
+}

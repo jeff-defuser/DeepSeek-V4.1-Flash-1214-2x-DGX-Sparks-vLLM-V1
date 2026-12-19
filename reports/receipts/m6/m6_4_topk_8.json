@@ -1,0 +1,401 @@
+{
+  "label": "m6_4_topk_8",
+  "total_passed": 16,
+  "total_tasks": 20,
+  "pass_rate_pct": 80.0,
+  "per_domain": {
+    "coding": {
+      "passed": 3,
+      "total": 5,
+      "pct": 60.0
+    },
+    "math": {
+      "passed": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "zh_tech": {
+      "passed": 2,
+      "total": 4,
+      "pct": 50.0
+    },
+    "dsml_tools": {
+      "passed": 4,
+      "total": 4,
+      "pct": 100.0
+    },
+    "long_context": {
+      "passed": 2,
+      "total": 2,
+      "pct": 100.0
+    }
+  },
+  "battery_wall_s": 682.9,
+  "total_completion_tokens": 19428,
+  "mean_think_tokens_on_reasoning_tasks": 1096.2,
+  "mean_comp_tokens_on_reasoning_tasks": 1252.2,
+  "battery_dspark_drafts": 5421,
+  "battery_dspark_alpha": 0.5169,
+  "battery_dspark_mean_toks_per_step": 3.585,
+  "greedy_3of3": {
+    "hashes": [
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18",
+      "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18"
+    ],
+    "exact_match_3of3": true,
+    "sha256": "aac1e5cd16f91a16c3f7d46828140482ce34fa0924852ba2698f5dc1b54a3c18"
+  },
+  "decode_bench": {
+    "c1": {
+      "concurrency": 1,
+      "total_completion_tokens": 192,
+      "wall_s": 9.181,
+      "aggregate_tok_s": 20.91,
+      "per_stream_mean_decode_tok_s": 22.79,
+      "mean_ttft_s": 0.7996,
+      "dspark_num_drafts": 73,
+      "dspark_num_draft_tokens": 365,
+      "dspark_num_accepted_tokens": 119,
+      "dspark_effective_k": 5.0,
+      "dspark_acceptance_rate_alpha": 0.326,
+      "dspark_mean_tokens_per_step": 2.63
+    },
+    "c2": {
+      "concurrency": 2,
+      "total_completion_tokens": 384,
+      "wall_s": 12.749,
+      "aggregate_tok_s": 30.12,
+      "per_stream_mean_decode_tok_s": 20.49,
+      "mean_ttft_s": 1.0724,
+      "dspark_num_drafts": 123,
+      "dspark_num_draft_tokens": 615,
+      "dspark_num_accepted_tokens": 265,
+      "dspark_effective_k": 5.0,
+      "dspark_acceptance_rate_alpha": 0.4309,
+      "dspark_mean_tokens_per_step": 3.154
+    },
+    "c4": {
+      "concurrency": 4,
+      "total_completion_tokens": 768,
+      "wall_s": 17.523,
+      "aggregate_tok_s": 43.83,
+      "per_stream_mean_decode_tok_s": 12.84,
+      "mean_ttft_s": 1.3734,
+      "dspark_num_drafts": 276,
+      "dspark_num_draft_tokens": 840,
+      "dspark_num_accepted_tokens": 497,
+      "dspark_effective_k": 3.04,
+      "dspark_acceptance_rate_alpha": 0.5917,
+      "dspark_mean_tokens_per_step": 2.801
+    },
+    "c5": {
+      "concurrency": 5,
+      "total_completion_tokens": 480,
+      "wall_s": 12.462,
+      "aggregate_tok_s": 38.52,
+      "per_stream_mean_decode_tok_s": 8.89,
+      "mean_ttft_s": 1.7447,
+      "dspark_num_drafts": 1,
+      "dspark_num_draft_tokens": 5,
+      "dspark_num_accepted_tokens": 0,
+      "dspark_effective_k": 5.0,
+      "dspark_acceptance_rate_alpha": 0.0,
+      "dspark_mean_tokens_per_step": 1.0
+    }
+  },
+  "mem_pre": {
+    "asus": {
+      "mem_total_mib": 124544,
+      "mem_used_mib": 121127,
+      "mem_avail_mib": 3416,
+      "mem_avail_gib": 3.336,
+      "swap_used_mib": 74
+    },
+    "msi": {
+      "mem_total_mib": 124542,
+      "mem_used_mib": 120816,
+      "mem_avail_mib": 3726,
+      "mem_avail_gib": 3.639,
+      "swap_used_mib": 70
+    }
+  },
+  "mem_post": {
+    "asus": {
+      "mem_total_mib": 124544,
+      "mem_used_mib": 122712,
+      "mem_avail_mib": 1831,
+      "mem_avail_gib": 1.788,
+      "swap_used_mib": 75
+    },
+    "msi": {
+      "mem_total_mib": 124542,
+      "mem_used_mib": 121608,
+      "mem_avail_mib": 2934,
+      "mem_avail_gib": 2.865,
+      "swap_used_mib": 70
+    }
+  },
+  "tasks": [
+    {
+      "id": "code_hard_01",
+      "domain": "coding",
+      "thinking": true,
+      "passed": true,
+      "detail": "ALL_TESTS_PASSED",
+      "elapsed_s": 64.022,
+      "prompt_tokens": 137,
+      "completion_tokens": 2004,
+      "reasoning_chars": 5743,
+      "content_chars": 1562,
+      "est_think_tokens": 1575
+    },
+    {
+      "id": "code_hard_02",
+      "domain": "coding",
+      "thinking": true,
+      "passed": false,
+      "detail": "File \"/tmp/tmp9lo9924f.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax",
+      "elapsed_s": 76.297,
+      "prompt_tokens": 128,
+      "completion_tokens": 2048,
+      "reasoning_chars": 6647,
+      "content_chars": 1170,
+      "est_think_tokens": 1741
+    },
+    {
+      "id": "code_hard_03",
+      "domain": "coding",
+      "thinking": true,
+      "passed": false,
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpu1ghj9oz.py\", line 4, in <module>\n    assert eval_expr(\"-2^2\", {}) == -4\n           ^^^^^^^^^\nNameError: name 'eval_expr' is not ",
+      "elapsed_s": 71.117,
+      "prompt_tokens": 209,
+      "completion_tokens": 2048,
+      "reasoning_chars": 7820,
+      "content_chars": 0,
+      "est_think_tokens": 2048
+    },
+    {
+      "id": "code_hard_04",
+      "domain": "coding",
+      "thinking": true,
+      "passed": true,
+      "detail": "ALL_TESTS_PASSED",
+      "elapsed_s": 23.951,
+      "prompt_tokens": 133,
+      "completion_tokens": 761,
+      "reasoning_chars": 1917,
+      "content_chars": 750,
+      "est_think_tokens": 547
+    },
+    {
+      "id": "code_hard_05",
+      "domain": "coding",
+      "thinking": true,
+      "passed": true,
+      "detail": "ALL_TESTS_PASSED",
+      "elapsed_s": 18.973,
+      "prompt_tokens": 175,
+      "completion_tokens": 603,
+      "reasoning_chars": 1277,
+      "content_chars": 1052,
+      "est_think_tokens": 331
+    },
+    {
+      "id": "math_comp_01",
+      "domain": "math",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=338 exp=338",
+      "elapsed_s": 20.302,
+      "prompt_tokens": 80,
+      "completion_tokens": 636,
+      "reasoning_chars": 1382,
+      "content_chars": 307,
+      "est_think_tokens": 520
+    },
+    {
+      "id": "math_comp_02",
+      "domain": "math",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=2862 exp=2862",
+      "elapsed_s": 42.133,
+      "prompt_tokens": 75,
+      "completion_tokens": 1326,
+      "reasoning_chars": 3328,
+      "content_chars": 255,
+      "est_think_tokens": 1232
+    },
+    {
+      "id": "math_comp_03",
+      "domain": "math",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=989 exp=989",
+      "elapsed_s": 41.671,
+      "prompt_tokens": 84,
+      "completion_tokens": 1545,
+      "reasoning_chars": 2986,
+      "content_chars": 382,
+      "est_think_tokens": 1370
+    },
+    {
+      "id": "math_comp_04",
+      "domain": "math",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=333 exp=333",
+      "elapsed_s": 61.503,
+      "prompt_tokens": 102,
+      "completion_tokens": 2109,
+      "reasoning_chars": 4245,
+      "content_chars": 727,
+      "est_think_tokens": 1801
+    },
+    {
+      "id": "math_comp_05",
+      "domain": "math",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=261 exp=261",
+      "elapsed_s": 15.187,
+      "prompt_tokens": 81,
+      "completion_tokens": 553,
+      "reasoning_chars": 976,
+      "content_chars": 324,
+      "est_think_tokens": 415
+    },
+    {
+      "id": "zh_tech_01",
+      "domain": "zh_tech",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=3 exp=3",
+      "elapsed_s": 15.019,
+      "prompt_tokens": 181,
+      "completion_tokens": 460,
+      "reasoning_chars": 883,
+      "content_chars": 347,
+      "est_think_tokens": 330
+    },
+    {
+      "id": "zh_tech_02",
+      "domain": "zh_tech",
+      "thinking": true,
+      "passed": false,
+      "detail": "got=None exp=5570560",
+      "elapsed_s": 78.633,
+      "prompt_tokens": 143,
+      "completion_tokens": 2048,
+      "reasoning_chars": 3375,
+      "content_chars": 0,
+      "est_think_tokens": 2048
+    },
+    {
+      "id": "zh_tech_03",
+      "domain": "zh_tech",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=3 exp=3",
+      "elapsed_s": 15.762,
+      "prompt_tokens": 255,
+      "completion_tokens": 470,
+      "reasoning_chars": 909,
+      "content_chars": 269,
+      "est_think_tokens": 363
+    },
+    {
+      "id": "zh_tech_04",
+      "domain": "zh_tech",
+      "thinking": true,
+      "passed": false,
+      "detail": "got=None exp=17",
+      "elapsed_s": 68.69,
+      "prompt_tokens": 219,
+      "completion_tokens": 2048,
+      "reasoning_chars": 3108,
+      "content_chars": 0,
+      "est_think_tokens": 2048
+    },
+    {
+      "id": "dsml_01",
+      "domain": "dsml_tools",
+      "thinking": false,
+      "passed": true,
+      "detail": "asus=True msi=True rdma=True",
+      "elapsed_s": 7.303,
+      "prompt_tokens": 584,
+      "completion_tokens": 241,
+      "reasoning_chars": 0,
+      "content_chars": 0,
+      "est_think_tokens": 0
+    },
+    {
+      "id": "dsml_02",
+      "domain": "dsml_tools",
+      "thinking": false,
+      "passed": true,
+      "detail": "q=True r=True",
+      "elapsed_s": 4.673,
+      "prompt_tokens": 541,
+      "completion_tokens": 163,
+      "reasoning_chars": 0,
+      "content_chars": 33,
+      "est_think_tokens": 0
+    },
+    {
+      "id": "dsml_03",
+      "domain": "dsml_tools",
+      "thinking": false,
+      "passed": true,
+      "detail": "q=True r=True",
+      "elapsed_s": 4.759,
+      "prompt_tokens": 556,
+      "completion_tokens": 176,
+      "reasoning_chars": 0,
+      "content_chars": 0,
+      "est_think_tokens": 0
+    },
+    {
+      "id": "dsml_04",
+      "domain": "dsml_tools",
+      "thinking": false,
+      "passed": true,
+      "detail": "calls=0 echoed=True",
+      "elapsed_s": 1.701,
+      "prompt_tokens": 520,
+      "completion_tokens": 27,
+      "reasoning_chars": 0,
+      "content_chars": 83,
+      "est_think_tokens": 0
+    },
+    {
+      "id": "needle_8k_multi",
+      "domain": "long_context",
+      "thinking": true,
+      "passed": true,
+      "detail": "got=2006 exp=2006",
+      "elapsed_s": 14.279,
+      "prompt_tokens": 7965,
+      "completion_tokens": 124,
+      "reasoning_chars": 192,
+      "content_chars": 128,
+      "est_think_tokens": 74
+    },
+    {
+      "id": "needle_33k",
+      "domain": "long_context",
+      "thinking": false,
+      "passed": true,
+      "detail": "matched=True preview='The ARCHIVAL BEACON TOKEN is **HELIOS-QUARTZ-58203**, with timestamp **2026-12-1'",
+      "elapsed_s": 36.829,
+      "prompt_tokens": 33059,
+      "completion_tokens": 38,
+      "reasoning_chars": 0,
+      "content_chars": 91,
+      "est_think_tokens": 0
+    }
+  ]
+}

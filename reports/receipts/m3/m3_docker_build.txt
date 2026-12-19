@@ -1,0 +1,134 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 3.61kB done
+#1 WARN: UndefinedVar: Usage of undefined variable '$PYTHONPATH' (line 58)
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/vllm/vllm-openai:cu135-nightly-44d15cc43dd72c1ef9eca8e37ff08704897eb7b8
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 127B done
+#3 DONE 0.0s
+
+#4 [ 1/12] FROM docker.io/vllm/vllm-openai:cu135-nightly-44d15cc43dd72c1ef9eca8e37ff08704897eb7b8
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 188.50kB done
+#5 DONE 0.0s
+
+#6 [ 2/12] WORKDIR /opt/surgical-v3
+#6 CACHED
+
+#7 [ 3/12] COPY NOTICE /opt/surgical-v3/NOTICE
+#7 CACHED
+
+#8 [ 4/12] COPY kernels/ /opt/surgical-v3/kernels/
+#8 CACHED
+
+#9 [ 5/12] COPY vllm_ext/ /opt/surgical-v3/vllm_ext/
+#9 DONE 0.0s
+
+#10 [ 6/12] COPY hooks/ /opt/surgical-v3/hooks/
+#10 DONE 0.0s
+
+#11 [ 7/12] COPY patches/ /opt/surgical-v3/patches/
+#11 DONE 0.0s
+
+#12 [ 8/12] COPY scripts/ /opt/surgical-v3/scripts/
+#12 DONE 0.0s
+
+#13 [ 9/12] RUN set -euo pipefail     && ARCH="$(uname -m)"     && gcc -O3 -std=c11 -Wall -Wextra -Werror -shared -fPIC -pthread        /opt/surgical-v3/kernels/engram_uring_sm121.c        -o "/opt/surgical-v3/kernels/libengram_uring_sm121_${ARCH}.so"
+#13 DONE 0.7s
+
+#14 [10/12] RUN set -euo pipefail     && nvcc -O3 --use_fast_math --std=c++17        -gencode=arch=compute_121a,code=sm_121a        --shared -Xcompiler -fPIC -Xptxas -v        -I /opt/surgical-v3/kernels        /opt/surgical-v3/kernels/moe_hybrid_sm121.cu        /opt/surgical-v3/kernels/moe_prefill_sm121.cu        -o /opt/surgical-v3/kernels/libsurgical_moe_sm121.so        2>&1 | tee /opt/surgical-v3/kernels/build_ptxas_sm121a.log     && echo "=== Build-time 0-spill assertion ==="     && if grep -E "spill stores|spill loads" /opt/surgical-v3/kernels/build_ptxas_sm121a.log           | grep -v "0 bytes spill stores, 0 bytes spill loads"; then          echo "FATAL: Non-zero register spill detected during AOT sm_121a build!" >&2;          exit 1;        fi     && if grep -E "bytes stack frame" /opt/surgical-v3/kernels/build_ptxas_sm121a.log           | grep -v "0 bytes stack frame"; then          echo "FATAL: Non-zero stack frame detected during AOT sm_121a build!" >&2;          exit 1;        fi     && echo "Build-time 0-spill assertion PASSED."
+#14 1.421 ptxas info    : 0 bytes gmem
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical35moe_hybrid_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical35moe_hybrid_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 48 registers, used 0 barriers
+#14 1.421 ptxas info    : Compile time = 11.622 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical33hybrid_post_down_had_sm121_kernelEiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical33hybrid_post_down_had_sm121_kernelEiNS_13HybridWeightsENS_15HybridWorkspaceE
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 36 registers, used 0 barriers
+#14 1.421 ptxas info    : Compile time = 5.621 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical28moe_hybrid_down_sm121_kernelEiiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical28moe_hybrid_down_sm121_kernelEiiNS_13HybridWeightsENS_15HybridWorkspaceE
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 96 registers, used 0 barriers, 1152 bytes smem
+#14 1.421 ptxas info    : Compile time = 67.231 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical31hybrid_post_swiglu_sm121_kernelEifNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical31hybrid_post_swiglu_sm121_kernelEifNS_13HybridWeightsENS_15HybridWorkspaceE
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 40 registers, used 0 barriers
+#14 1.421 ptxas info    : Compile time = 17.224 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical31moe_hybrid_gate_up_sm121_kernelEPK13__nv_bfloat16iiNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical31moe_hybrid_gate_up_sm121_kernelEPK13__nv_bfloat16iiNS_13HybridWeightsENS_15HybridWorkspaceE
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 96 registers, used 0 barriers, 1152 bytes smem
+#14 1.421 ptxas info    : Compile time = 60.870 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical30hybrid_prep_x_rot_sm121_kernelEPK13__nv_bfloat16iNS_13HybridWeightsENS_15HybridWorkspaceE' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical30hybrid_prep_x_rot_sm121_kernelEPK13__nv_bfloat16iNS_13HybridWeightsENS_15HybridWorkspaceE
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 40 registers, used 0 barriers
+#14 1.421 ptxas info    : Compile time = 6.415 ms
+#14 1.421 ptxas info    : Compiling entry function '_ZN8surgical25group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_' for 'sm_121a'
+#14 1.421 ptxas info    : Function properties for _ZN8surgical25group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_
+#14 1.421     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 1.421 ptxas info    : Used 40 registers, used 1 barriers, 4224 bytes smem
+#14 1.421 ptxas info    : Compile time = 21.839 ms
+#14 2.822 ptxas info    : 0 bytes gmem
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical32prefill_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical32prefill_reduce_topk_sm121_kernelEPK6__halfPKiPKfP13__nv_bfloat16iiif
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 48 registers, used 0 barriers
+#14 2.822 ptxas info    : Compile time = 11.563 ms
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical34prefill_post_down_had_sm121_kernelEP6__halfPKiPKhS3_PKS0_S7_ii' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical34prefill_post_down_had_sm121_kernelEP6__halfPKiPKhS3_PKS0_S7_ii
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 24 registers, used 0 barriers
+#14 2.822 ptxas info    : Compile time = 3.790 ms
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical43prefill_post_gate_up_swiglu_i8_sm121_kernelEPK6__halfS2_PKiPKhS4_S2_S2_S2_S2_S2_S2_PaPfiif' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical43prefill_post_gate_up_swiglu_i8_sm121_kernelEPK6__halfS2_PKiPKhS4_S2_S2_S2_S2_S2_S2_PaPfiif
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 40 registers, used 0 barriers
+#14 2.822 ptxas info    : Compile time = 16.347 ms
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical32moe_prefill_gemm_i8_sm121_kernelEPKaPKfP6__halfiiiiPKiPKhS7_S7_S7_S9_S9_S3_iiPKtSB_' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical32moe_prefill_gemm_i8_sm121_kernelEPKaPKfP6__halfiiiiPKiPKhS7_S7_S7_S9_S9_S3_iiPKtSB_
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 168 registers, used 1 barriers, 14208 bytes smem
+#14 2.822 ptxas info    : Compile time = 43.583 ms
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical32prefill_prep_act_i8_sm121_kernelEPK13__nv_bfloat16PKiS4_PKhS4_PK6__halfS9_PaPfii' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical32prefill_prep_act_i8_sm121_kernelEPK13__nv_bfloat16PKiS4_PKhS4_PK6__halfS9_PaPfii
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 28 registers, used 0 barriers
+#14 2.822 ptxas info    : Compile time = 8.322 ms
+#14 2.822 ptxas info    : Compiling entry function '_ZN8surgical33prefill_group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_S4_S4_' for 'sm_121a'
+#14 2.822 ptxas info    : Function properties for _ZN8surgical33prefill_group_routes_sm121_kernelEPKiPKhS1_iiiPiS4_PhS4_S4_S4_S4_S4_S4_S4_
+#14 2.822     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+#14 2.822 ptxas info    : Used 40 registers, used 1 barriers, 4096 bytes smem
+#14 2.822 ptxas info    : Compile time = 7.448 ms
+#14 3.292 === Build-time 0-spill assertion ===
+#14 3.295 Build-time 0-spill assertion PASSED.
+#14 DONE 3.3s
+
+#15 [11/12] RUN python3 -c 'import site, pathlib; p = pathlib.Path(site.getsitepackages()[0]) / "surgical_v3.pth"; p.write_text("/opt/surgical-v3/vllm_ext\n/opt/surgical-v3/hooks\n")'
+#15 DONE 0.2s
+
+#16 [12/12] RUN python3 -c "import surgical_moe_quant as smq, engram_nvme_layer as enl, dsv41_odirect_loader as odl; from vllm.model_executor.layers.quantization import QUANTIZATION_METHODS; assert 'surgical_hybrid_moe' in QUANTIZATION_METHODS, 'surgical_hybrid_moe not registered!'; assert smq.SurgicalHybridMoEConfig is not None and smq.SurgicalHybridMoEMethod is not None; ops = enl.register_engram_splitting_ops(); assert ops == ('surgical::engram_prefetch', 'surgical::engram_wait_dequant'); assert hasattr(odl, 'map_dsv41_tensor_name'); print('BUILD_ASSERTIONS_PASSED:', ops)"
+#16 4.839 Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+#16 4.875 W1215 10:27:40.763000 1 torch/utils/cpp_extension.py:184] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+#16 6.847 BUILD_ASSERTIONS_PASSED: ('surgical::engram_prefetch', 'surgical::engram_wait_dequant')
+#16 DONE 8.4s
+
+#17 exporting to image
+#17 exporting layers 0.0s done
+#17 writing image sha256:527b1f9c9c08d5ce85683cc829ad603436f756fc2c1a4fe9d0775252420b9062 done
+#17 naming to docker.io/library/dsv41-surgical-v3:m3 done
+#17 DONE 0.0s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - UndefinedVar: Usage of undefined variable '$PYTHONPATH' (line 58)

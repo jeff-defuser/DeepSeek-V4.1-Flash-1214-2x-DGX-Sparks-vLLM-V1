@@ -1,0 +1,144 @@
+{
+  "image": "dsv41-surgical-v3:m5",
+  "image_id": "81b26951cd12498a74657f7763d93d35c19f3bea227e5f0ee65cffe922e56b32",
+  "warm_jit_boot_s": 67,
+  "kv_cache_tokens": 144966,
+  "kv_cache_concurrency_at_128k": 1.11,
+  "empty_cudagraph_warnings": {
+    "asus": 0,
+    "msi": 0
+  },
+  "directive_m5_2_post_pwal_trim": {
+    "asus_target_load": {
+      "params": "2557/2557",
+      "gib": 93.13,
+      "cuda_alloc_gib": 94.82,
+      "cuda_resv_gib": 94.85,
+      "malloc_trim": 1
+    },
+    "msi_target_load": {
+      "params": "2557/2557",
+      "gib": 93.13,
+      "elapsed_s": 17.68,
+      "throughput_GBps": 5.65,
+      "cached_delta_mib": 0.0,
+      "swap_delta_mib": -0.2,
+      "cuda_alloc_gib": 94.82,
+      "cuda_resv_gib": 94.85,
+      "malloc_trim": 1
+    },
+    "asus_dspark_load": {
+      "params": "99/101",
+      "gib": 3.81,
+      "net_load_delta_gib": -3.94,
+      "mem_avail_after_gib": 6.6,
+      "cuda_alloc_gib": 98.71,
+      "cuda_resv_gib": 98.74,
+      "malloc_trim": 1
+    },
+    "msi_dspark_load": {
+      "params": "99/101",
+      "gib": 3.81,
+      "elapsed_s": 0.81,
+      "throughput_GBps": 5.05,
+      "net_load_delta_gib": -3.95,
+      "mem_avail_after_gib": 7.52,
+      "cuda_alloc_gib": 98.71,
+      "cuda_resv_gib": 98.74,
+      "malloc_trim": 1
+    }
+  },
+  "directive_m5_4_coalesced_engram": {
+    "layers": [
+      1,
+      14
+    ],
+    "eager_breaks_pre_layer0": 1,
+    "d2h_syncs_pre_layer0": 1,
+    "row_cache_mib": 256,
+    "scale_cache_mib": 32,
+    "r1_full_run_stats": {
+      "asus": {
+        "active_tokens": 90903,
+        "nvme_w_reads": 213818,
+        "row_cache_hit_pct": 83.65,
+        "last_us_l1_l14": [
+          814.7,
+          892.5
+        ]
+      },
+      "msi": {
+        "active_tokens": 90903,
+        "nvme_w_reads": 309861,
+        "row_cache_hit_pct": 78.77,
+        "last_us_l1_l14": [
+          933.6,
+          733.5
+        ]
+      }
+    }
+  },
+  "dspark_full_run_prometheus": {
+    "total_drafts": 809,
+    "total_draft_tokens": 3501,
+    "total_accepted_tokens": 1945,
+    "overall_alpha": 0.5556,
+    "mean_tokens_per_step": 3.404,
+    "per_position_acceptance": {
+      "pos0": "665/809 (82.2%)",
+      "pos1": "491/809 (60.7%)",
+      "pos2": "379/809 (46.8%)",
+      "pos3": "226/537 (42.1%)",
+      "pos4": "184/537 (34.3%)"
+    }
+  },
+  "host_uma_and_swap_v2_zero_leak": {
+    "asus": {
+      "pre_boot_mem_avail_mib": 120438,
+      "post_boot_mem_avail_mib": 3426,
+      "post_32k_mem_avail_mib": 2290,
+      "post_teardown_mem_avail_mib": 120461,
+      "swap_pre_mib": 76,
+      "swap_post_boot_mib": 76,
+      "swap_post_32k_mib": 75,
+      "swap_delta_mib": -1,
+      "free_nvme_gib": 387,
+      "clock_mhz": 1989,
+      "temp_c": 55
+    },
+    "msi": {
+      "pre_boot_mem_avail_mib": 120443,
+      "post_boot_mem_avail_mib": 4353,
+      "post_32k_mem_avail_mib": 2937,
+      "post_teardown_mem_avail_mib": 120070,
+      "swap_pre_mib": 86,
+      "swap_post_boot_mib": 79,
+      "swap_post_32k_mib": 77,
+      "swap_delta_mib": -9,
+      "free_nvme_tb": 1.8,
+      "clock_mhz": 1989,
+      "temp_c": 60
+    }
+  },
+  "viterbi_2b_gb10_silicon_characterization": {
+    "state_bits_8_S256": {
+      "tiles_per_s": 1226609,
+      "rel_mse": 0.1251,
+      "cos": 0.935942,
+      "spills": 0
+    },
+    "state_bits_10_S1024_used": {
+      "tiles_per_s": 563661,
+      "rel_mse": 0.1204,
+      "cos": 0.938503,
+      "spills": 0,
+      "net_moe_cos_delta_vs_s16384": 0.00015
+    },
+    "state_bits_14_S16384": {
+      "tiles_per_s": 65608,
+      "rel_mse": 0.11459,
+      "cos": 0.941574,
+      "spills": 0
+    }
+  }
+}

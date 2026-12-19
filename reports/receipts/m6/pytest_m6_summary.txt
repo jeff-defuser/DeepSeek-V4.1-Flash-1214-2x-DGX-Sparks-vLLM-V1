@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.9, pytest-9.2.0, pluggy-1.7.0 -- /home/jeff/Projects/agy/local-AI/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/jeff/Projects/agy/local-AI
+configfile: pyproject.toml
+plugins: anyio-4.16.0, hypothesis-6.173.3
+collecting ... collected 43 items
+
+dsv41-surgical-v3/tests/test_engram_uring.py::test_z3_engram_uring_sector_offset_and_bounds PASSED [  2%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_z3_engram_hash_no_int64_overflow_and_c_py_mod_equivalence PASSED [  4%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_z3_monotonic_sort_and_ring_partition_completeness PASSED [  6%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_z3_pin_scales_auto_memory_safety PASSED [  9%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_c11_hasher_matches_reference_all_edge_cases PASSED [ 11%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_odirect_uring_bit_exact_all_modes[1] PASSED [ 13%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_odirect_uring_bit_exact_all_modes[0] PASSED [ 16%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_odirect_uring_bit_exact_all_modes[auto] PASSED [ 18%]
+dsv41-surgical-v3/tests/test_engram_uring.py::test_strict_odirect_rejects_unaligned_file PASSED [ 20%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_shard_counts_and_upstream_revision PASSED [ 23%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_non_routed_backbone_spine_exact_parity PASSED [ 25%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_tp2_shardability_and_alignment_invariants PASSED [ 27%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_stage_a_and_stage_b_exact_byte_ledger PASSED [ 30%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_clean_room_apache2_license_firewall PASSED [ 32%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_z3_engram_zero_sector_straddling PASSED [ 34%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_z3_engram_tp2_prime_partition_exact PASSED [ 37%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_z3_safetensors_4k_odirect_alignment_and_nonoverlap PASSED [ 39%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_z3_tp2_hadamard_nvfp4_mxfp8_block_alignment PASSED [ 41%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_pack_engram_tp2_synthetic_bit_exact PASSED [ 44%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_build_stage_a_tp2_synthetic_and_odirect_load PASSED [ 46%]
+dsv41-surgical-v3/tests/test_m1_splice_and_z3.py::test_vllm_tp2_param_spec_matches_splicer_rules PASSED [ 48%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_z3_smem_xor_swizzle_bank_conflict_free PASSED [ 51%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_z3_mul1_trellis_bit_window_bounds_and_2word_span[2] PASSED [ 53%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_z3_mul1_trellis_bit_window_bounds_and_2word_span[3] PASSED [ 55%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_z3_e2m1_lut_bit_exact PASSED [ 58%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_z3_dynamic_topk_and_hybrid_workspace_bounds PASSED [ 60%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_directive3_apst_active_window_idle_zero_pings PASSED [ 62%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_directive4_odirect_dspark_context_wkv_and_strict_completeness SKIPPED [ 65%]
+dsv41-surgical-v3/tests/test_m3_kernels_and_z3.py::test_surgical_moe_tier_table_and_clamped_swiglu PASSED [ 67%]
+dsv41-surgical-v3/tests/test_m4_directives_and_gearbox.py::test_z3_dynamic_k_gearbox_hybrid_verify_cap PASSED [ 69%]
+dsv41-surgical-v3/tests/test_m4_directives_and_gearbox.py::test_dynamic_k_schedule_and_builder PASSED [ 72%]
+dsv41-surgical-v3/tests/test_m4_directives_and_gearbox.py::test_directive_m4_3_tensor_name_mappings PASSED [ 74%]
+dsv41-surgical-v3/tests/test_m4_directives_and_gearbox.py::test_directive_m4_1_no_shared_experts_call_in_apply_source PASSED [ 76%]
+dsv41-surgical-v3/tests/test_m4_directives_and_gearbox.py::test_directive_m4_2_nvme_engram_zero_vram_source_contract PASSED [ 79%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_z3_mxfp4_to_nvfp4_exact_pow2_transcode PASSED [ 81%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_z3_stage_b_waterfill_byte_budget PASSED [ 83%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_mxfp4_to_nvfp4_bit_exact_roundtrip PASSED [ 86%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_http_range_coalescing PASSED [ 88%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_waterfill_solver_enforces_directive_m5_1_guardrails PASSED [ 90%]
+dsv41-surgical-v3/tests/test_m5_waterfill_and_z3.py::test_directive_m5_2_m5_4_and_stage_b_tensor_mappings PASSED [ 93%]
+dsv41-surgical-v3/tests/test_m6_prefill_cx7_z3.py::test_z3_m6_2_multi_mtile_grid_bound_and_subtile_coverage PASSED [ 95%]
+dsv41-surgical-v3/tests/test_m6_prefill_cx7_z3.py::test_z3_m6_3_cx7_packed_layout_alignment_and_quant_bound PASSED [ 97%]
+dsv41-surgical-v3/tests/test_m6_prefill_cx7_z3.py::test_m6_3_reference_cx7_8bit_allreduce_fidelity_and_commutativity PASSED [100%]
+
+======================== 42 passed, 1 skipped in 2.33s =========================

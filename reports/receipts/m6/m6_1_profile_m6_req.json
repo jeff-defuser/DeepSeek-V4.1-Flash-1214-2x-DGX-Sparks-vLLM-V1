@@ -1,0 +1,12 @@
+{
+  "label": "xray_m6_dspark",
+  "profile_req": {
+    "prompt_tokens": 37,
+    "completion_tokens": 64,
+    "ttft_s": 0.4421,
+    "decode_s": 4.3153,
+    "total_s": 4.7574,
+    "prefill_tok_s": 83.69,
+    "decode_tok_s": 14.6
+  }
+}

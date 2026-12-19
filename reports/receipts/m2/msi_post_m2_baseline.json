@@ -1,0 +1,9 @@
+{
+  "host": "msi",
+  "MemAvailable_GiB": 117.166,
+  "Cached_MiB": 55501.64,
+  "SwapUsed_MiB": 8.54,
+  "nvme_free": "1974G",
+  "gpu": "NVIDIA GB10, 305 MHz, 44, 5.66 W",
+  "gpu_compute_procs": 0
+}

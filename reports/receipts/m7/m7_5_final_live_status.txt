@@ -1,0 +1,15 @@
+==================================================================
+Cluster Mode : dsv41 (2x Spark TP=2 Golden on :18401)
+Units        : asus:dsv41-surgical-v3-rank0.service=active | msi:dsv41-surgical-v3-rank1.service=active | asus:qwen4-35b-fp8.service=inactive
+Health HTTP  : DSV41 :18401=200 | Qwen4 :18301=000
+==================================================================
+--- asus ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up 54 minutes
+RAM: MemAvailable=1.97 GiB | SwapUsed=74.0 MiB
+GPU: NVIDIA GB10, 52, 8.50 W, 1989 MHz
+--- msi ---
+NAMES               IMAGE                      STATUS
+dsv41-surgical-v3   dsv41-surgical-v3:golden   Up 54 minutes
+RAM: MemAvailable=3.03 GiB | SwapUsed=70.9 MiB
+GPU: NVIDIA GB10, 55, 9.34 W, 1989 MHz

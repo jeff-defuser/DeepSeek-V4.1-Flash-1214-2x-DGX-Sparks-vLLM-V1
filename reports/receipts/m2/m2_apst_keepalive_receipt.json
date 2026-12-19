@@ -1,0 +1,35 @@
+{
+  "keepalive_off": {
+    "keepalive_interval_ms": 0,
+    "idle_gap_ms": 160,
+    "trials": 16,
+    "mean_us": 2462.81,
+    "p50_us": 2467.63,
+    "p95_us": 2531.0,
+    "p99_us": 2561.01,
+    "max_us": 2568.51,
+    "keepalive_pings": 0
+  },
+  "keepalive_on_20ms": {
+    "keepalive_interval_ms": 20,
+    "idle_gap_ms": 160,
+    "trials": 16,
+    "mean_us": 609.21,
+    "p50_us": 596.7,
+    "p95_us": 785.89,
+    "p99_us": 805.89,
+    "max_us": 810.89,
+    "keepalive_pings": 108
+  },
+  "keepalive_on_4ms": {
+    "keepalive_interval_ms": 4,
+    "idle_gap_ms": 160,
+    "trials": 16,
+    "mean_us": 356.11,
+    "p50_us": 271.36,
+    "p95_us": 811.66,
+    "p99_us": 822.77,
+    "max_us": 825.54,
+    "keepalive_pings": 573
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASSED",
+  "elapsed_s": 36.23,
+  "model_architecture": "DeepseekV41ForCausalLM (VL + 2L CED) + DSparkDeepseekV4ForCausalLM (3L MTP)",
+  "backbone_tiers": {
+    "nvfp4": 4,
+    "mul1_3b": 4,
+    "mul1_2b": 4
+  },
+  "dspark_expert_quant": "lossless_mxfp4",
+  "directive_4_odirect_loader": {
+    "target_params_loaded": 144,
+    "target_params_unloaded": 0,
+    "dspark_params_loaded": 100,
+    "dspark_params_unloaded": 0,
+    "context_wkv_stages_loaded": [
+      0,
+      1,
+      2
+    ],
+    "context_wkv_weight_byte_exact": true,
+    "context_wkv_scale_byte_exact": true,
+    "strict_missing_param_guard_caught": true
+  },
+  "directive_2_post_load_pin_scales": {
+    "reserved_tight_ram_pin_scales_effective": 0,
+    "post_load_ample_ram_pin_scales_effective": 1,
+    "engram_scale_nvme_reads": 0
+  },
+  "directive_1_piecewise_cudagraph": {
+    "splitting_ops": [
+      "surgical::engram_prefetch",
+      "surgical::engram_wait_dequant"
+    ],
+    "replays_executed": 3,
+    "prefetch_calls_delta": 3,
+    "wait_calls_delta": 3,
+    "greedy_parity_A": true,
+    "greedy_parity_B": true,
+    "eager_vs_cudagraph_logits_max_diff_A": 0.0,
+    "eager_vs_cudagraph_logits_max_diff_B": 0.0,
+    "eager_vs_cudagraph_engram_max_diff_A": 0.0,
+    "eager_vs_cudagraph_engram_max_diff_B": 0.0,
+    "eager_vs_cudagraph_dspark_ctx_max_diff_B": 0.0,
+    "consecutive_replay_A_vs_B_engram_max_diff": 4.226562,
+    "consecutive_replay_A_vs_B_logits_max_diff": 14.125,
+    "repeat_replay_A_determinism_diff": 0.0
+  }
+}

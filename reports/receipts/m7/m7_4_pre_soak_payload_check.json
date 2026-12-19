@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "no_think_warmup": {
+    "ok": true,
+    "error": null,
+    "content": "READY",
+    "e2e_ms": 256.29
+  },
+  "think_plus_dsml_tool_turn0": {
+    "ok": true,
+    "error": null,
+    "prompt_tokens": 1158,
+    "completion_tokens": 144,
+    "reasoning_chars": 187,
+    "reasoning_preview": "The user asks: \"Step by step, compute 17 * 23, then inspect the root directory '.' using the `list_dir` tool.\"\n\nSo I should compute 17*23 = 391, then call list_",
+    "tool_names": [
+      "list_dir"
+    ],
+    "tool_call_valid": true,
+    "tool_calls": [
+      {
+        "id": "call_3925ce41779b4b4abd3bd781",
+        "type": "function",
+        "function": {
+          "name": "list_dir",
+          "arguments": "{\"path\": \".\"}"
+        },
+        "parsed_arguments": {
+          "path": "."
+        }
+      }
+    ],
+    "ttft_ms": 1744.62,
+    "decode_tok_s": 53.26,
+    "finish_reason": "tool_calls"
+  }
+}

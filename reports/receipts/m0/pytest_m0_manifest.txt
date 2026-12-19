@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.9, pytest-9.2.0, pluggy-1.7.0 -- /home/jeff/Projects/agy/local-AI/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/jeff/Projects/agy/local-AI
+configfile: pyproject.toml
+plugins: anyio-4.16.0, hypothesis-6.173.3
+collecting ... collected 5 items
+
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_shard_counts_and_upstream_revision PASSED [ 20%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_non_routed_backbone_spine_exact_parity PASSED [ 40%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_tp2_shardability_and_alignment_invariants PASSED [ 60%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_stage_a_and_stage_b_exact_byte_ledger PASSED [ 80%]
+dsv41-surgical-v3/tests/test_m0_manifest_ledger.py::test_clean_room_apache2_license_firewall PASSED [100%]
+
+============================== 5 passed in 1.02s ===============================
