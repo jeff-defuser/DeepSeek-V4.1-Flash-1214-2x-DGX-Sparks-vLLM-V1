@@ -1,4 +1,4 @@
-# `DeepSeek-V4.1-DGX-Spark-vLLM-V1`
+# 兩台 NVIDIA DGX Spark 本機運行 DeepSeek-V4.1-Flash-1214（763B）— 客製 vLLM 引擎（`V1`）
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a> | <strong>繁體中文</strong>
@@ -43,6 +43,15 @@
 | `M5` | Stage-B 水位分層（`NVFP4 + 3b + 2b`）A/B 實測 | [`reports/M5_stage_b_waterfill_report.md`](reports/M5_stage_b_waterfill_report.md) |
 | `M6` | CUPTI 剖析、`humming` MXFP8、`v3` Prefill MoE、`top_k=6/7/8` 掃描 | [`reports/M6_cx7_topk_report.md`](reports/M6_cx7_topk_report.md) |
 | `M7` | 程式碼瘦身、Z3 形式化證明、`systemd` 切換器與 `50.2m` `c=4` 長穩認證 | [`reports/M7_golden_certification_report.md`](reports/M7_golden_certification_report.md) |
+
+## 致謝（Credits）
+
+本專案建立於以下優秀開源專案之上（全數嚴格採用 Apache-2.0 / MIT / BSD 寬鬆條款，完整版本與提交雜湊見 [`NOTICE`](NOTICE)）：
+
+- **[TensorFold (`ashhart/TensorFold`)](https://github.com/ashhart/TensorFold)**（`Apache-2.0`）—— 提供零 Python 的 Zig + 原生 CUDA 極速推理底盤。
+- **[MiaAI-Lab (`MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks`)](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)**（`Apache-2.0`）—— 提供 `v1.4.2`（`0001..0093`）2× DGX Spark 併發平滑（`PREFILL_PIECES`、`SSE_PACE`）、`SESSION_MARKS`、多流 CUDA 競態修復與獨立視覺側車方案。
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)**（`Apache-2.0`）—— 支撐了分支一（`vLLM V1`）基線與單機 `Qwen4-35B` 引擎，其 CUPTI 實測剖析直接確立了 `TensorFold` 架構方向。
+- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**（`MIT`），以及社群貢獻者 **Avifenesh**（`EXL3 2.8bpw` / `drinkme`）、**sudoingx**（`dgx-spark-deepseek-v41`）、**nickharris808**（`certhead`）、**knapcio**（`ds41-fast`）、**Piecrust**（`abliteration`）、**ExLlamaV3**（`MUL1`）與 **xgrammar**。
 
 ## 授權條款
 

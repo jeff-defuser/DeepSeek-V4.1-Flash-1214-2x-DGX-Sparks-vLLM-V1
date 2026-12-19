@@ -1,4 +1,4 @@
-# Self-Learning Course: Hosting `DeepSeek-V4.1-Flash-1214` (763B) on `2× NVIDIA DGX Spark`
+# Self-Learning Course: Hosting DeepSeek-V4.1-Flash-1214 (763B) on Two NVIDIA DGX Sparks
 
 **Language:** **English** | [简体中文](SELF_LEARNING_COURSE.zh-CN.md) | [繁體中文](SELF_LEARNING_COURSE.zh-TW.md)
 

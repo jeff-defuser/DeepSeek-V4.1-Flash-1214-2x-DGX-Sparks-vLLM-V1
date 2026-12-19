@@ -1,4 +1,4 @@
-# `DeepSeek-V4.1-DGX-Spark-vLLM-V1`
+# DeepSeek-V4.1-Flash-1214 (763B) on Two NVIDIA DGX Sparks — Custom vLLM Engine (`V1`)
 
 <p align="center">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.zh-TW.md">繁體中文</a>
@@ -43,6 +43,15 @@
 | `M5` | Stage-B Water-Fill (`NVFP4 + 3b + 2b`) A/B | [`reports/M5_stage_b_waterfill_report.md`](reports/M5_stage_b_waterfill_report.md) |
 | `M6` | CUPTI X-Ray, `humming` MXFP8, `v3` prefill MoE, `top_k=6/7/8` sweep | [`reports/M6_cx7_topk_report.md`](reports/M6_cx7_topk_report.md) |
 | `M7` | Poteto Diet, Z3 formal proofs, `systemd` switcher & `50.2m` `c=4` soak | [`reports/M7_golden_certification_report.md`](reports/M7_golden_certification_report.md) |
+
+## Credits & Acknowledgments
+
+This project builds on outstanding open-source work (all strictly permissive Apache-2.0 / MIT / BSD — see [`NOTICE`](NOTICE) for full pins and commit hashes):
+
+- **[TensorFold (`ashhart/TensorFold`)](https://github.com/ashhart/TensorFold)** (`Apache-2.0`) — The zero-Python Zig + native CUDA inference engine that forms our high-speed foundation.
+- **[MiaAI-Lab (`MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks`)](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)** (`Apache-2.0`) — `v1.4.2` (`0001..0093`) patches for 2× DGX Spark concurrency smoothness (`PREFILL_PIECES`, `SSE_PACE`), `SESSION_MARKS`, multi-stream CUDA race fixes, and the isolated Vision sidecar.
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** (`Apache-2.0`) — Powered our Branch 1 (`vLLM V1`) baseline and our single-Spark `Qwen4-35B` engine, whose CUPTI profiling directly guided the `TensorFold` architecture.
+- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (`MIT`), plus community work from **Avifenesh** (`EXL3 2.8bpw` / `drinkme`), **sudoingx** (`dgx-spark-deepseek-v41`), **nickharris808** (`certhead`), **knapcio** (`ds41-fast`), **Piecrust** (`abliteration`), **ExLlamaV3** (`MUL1`), and **xgrammar**.
 
 ## License
 
