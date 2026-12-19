@@ -46,12 +46,14 @@
 
 ## 致谢（Credits）
 
-本项目建立在以下优秀开源项目的基础之上（全部严格采用 Apache-2.0 / MIT / BSD 宽松协议，完整版本与提交哈希见 [`NOTICE`](NOTICE)）：
+本 `vLLM V1` 仓库严格基于以下宽松开源项目构建（完整署名见 [`NOTICE`](NOTICE)）：
 
-- **[TensorFold (`ashhart/TensorFold`)](https://github.com/ashhart/TensorFold)**（`Apache-2.0`）—— 提供零 Python 的 Zig + 原生 CUDA 极速推理底座。
-- **[MiaAI-Lab (`MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks`)](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)**（`Apache-2.0`）—— 提供 `v1.4.2`（`0001..0093`）2× DGX Spark 并发平滑（`PREFILL_PIECES`、`SSE_PACE`）、`SESSION_MARKS`、多流 CUDA 竞态修复与独立视觉侧车方案。
-- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)**（`Apache-2.0`）—— 支撑了分支一（`vLLM V1`）基线与单机 `Qwen4-35B` 引擎，其 CUPTI 实测剖析直接确立了 `TensorFold` 架构方向。
-- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**（`MIT`），以及社区贡献者 **Avifenesh**（`EXL3 2.8bpw` / `drinkme`）、**sudoingx**（`dgx-spark-deepseek-v41`）、**nickharris808**（`certhead`）、**knapcio**（`ds41-fast`）、**Piecrust**（`abliteration`）、**ExLlamaV3**（`MUL1`）与 **xgrammar**。
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)**（`Apache-2.0`）—— 基础推理服务引擎与 `DeepseekV41ForCausalLM` 架构。
+- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**（`MIT`）—— 原生模型权重及参考 `inference/` 与 `encoding/` 实现。
+- **[FlashInfer (`flashinfer-ai/flashinfer`)](https://github.com/flashinfer-ai/flashinfer)**（`Apache-2.0 / BSD-3-Clause`）—— Blackwell MLA / 稀疏注意力原语。
+- **[ExLlamaV3 (`turboderp-org/exllamav3`)](https://github.com/turboderp-org/exllamav3)**（`MIT`）—— EXL3 `MUL1` 格点编码与 Walsh-Hadamard 格式规范及设备端数学。
+- **[diffbot (`DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000`)](https://huggingface.co/diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000)**（`MIT`）—— 经过校准的 3-bit `MUL1` 路由专家权重（`shards 03..42`）。
+- **[LibertAIDAI (`DeepSeek-V4.1-Flash-1214-NVFP4`)](https://huggingface.co/LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4)**（`MIT`）—— 无损 `MXFP4 -> NVFP4` 专家转码规范。
 
 ## 许可证
 

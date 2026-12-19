@@ -46,12 +46,14 @@
 
 ## Credits & Acknowledgments
 
-This project builds on outstanding open-source work (all strictly permissive Apache-2.0 / MIT / BSD — see [`NOTICE`](NOTICE) for full pins and commit hashes):
+This `vLLM V1` repository builds strictly on the following permissive open-source projects (see [`NOTICE`](NOTICE) for exact attributions):
 
-- **[TensorFold (`ashhart/TensorFold`)](https://github.com/ashhart/TensorFold)** (`Apache-2.0`) — The zero-Python Zig + native CUDA inference engine that forms our high-speed foundation.
-- **[MiaAI-Lab (`MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks`)](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)** (`Apache-2.0`) — `v1.4.2` (`0001..0093`) patches for 2× DGX Spark concurrency smoothness (`PREFILL_PIECES`, `SSE_PACE`), `SESSION_MARKS`, multi-stream CUDA race fixes, and the isolated Vision sidecar.
-- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** (`Apache-2.0`) — Powered our Branch 1 (`vLLM V1`) baseline and our single-Spark `Qwen4-35B` engine, whose CUPTI profiling directly guided the `TensorFold` architecture.
-- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (`MIT`), plus community work from **Avifenesh** (`EXL3 2.8bpw` / `drinkme`), **sudoingx** (`dgx-spark-deepseek-v41`), **nickharris808** (`certhead`), **knapcio** (`ds41-fast`), **Piecrust** (`abliteration`), **ExLlamaV3** (`MUL1`), and **xgrammar**.
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** (`Apache-2.0`) — Base serving engine and `DeepseekV41ForCausalLM` architecture.
+- **[DeepSeek-AI (`DeepSeek-V4.1-Flash-1214`)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (`MIT`) — Native model weights, reference `inference/` and `encoding/`.
+- **[FlashInfer (`flashinfer-ai/flashinfer`)](https://github.com/flashinfer-ai/flashinfer)** (`Apache-2.0 / BSD-3-Clause`) — Blackwell MLA / sparse attention primitives.
+- **[ExLlamaV3 (`turboderp-org/exllamav3`)](https://github.com/turboderp-org/exllamav3)** (`MIT`) — EXL3 `MUL1` trellis and Walsh-Hadamard format specification / device math.
+- **[diffbot (`DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000`)](https://huggingface.co/diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000)** (`MIT`) — Calibrated 3-bit `MUL1` routed expert weights (`shards 03..42`).
+- **[LibertAIDAI (`DeepSeek-V4.1-Flash-1214-NVFP4`)](https://huggingface.co/LibertAIDAI/DeepSeek-V4.1-Flash-1214-NVFP4)** (`MIT`) — Lossless `MXFP4 -> NVFP4` expert transcode specification.
 
 ## License
 
